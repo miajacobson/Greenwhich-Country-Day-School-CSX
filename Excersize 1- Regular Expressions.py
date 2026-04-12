@@ -1,11 +1,12 @@
 # =====================================================================================
 # LING48/CS72 Homework 1: Eliza-style Chatbot
-# Rolando Coto (rolando.a.coto.solano@dartmouth.edu)
-# Last modification: 2026/03/29
+# Mia Jacobson
+# Last modification: 2026/04/12
 #
 # The program uses regular expressions to parse a user's input and generate a
-# response in English. Be sure to test your regular expressions. I recommend
-# making them in a site like https://regex101.com/. 
+# response in Spanish. There are 8 different regular expressions that the program uses to generate a response, 
+# and if the user's input does not match any of the regular expressions, then the program will respond with 
+# "Cuéntame más."
 # =====================================================================================
 
 # Import libraries for processing of operating system input (os,sys), 
@@ -29,7 +30,7 @@ import re
 
 def eliza(userInput):
 
-    # Create the variable output, which will contain our response
+    # Create empty string variable for output, which will contain our response
     output = ""
 
     # Create the regular expressions
@@ -53,71 +54,70 @@ def eliza(userInput):
     handleInsults8 = re.search(rehandleinsults8, userInput)
 
 
-    #if the input matches the regular expression:
-    #if (re.compile(reHello1).match(input)):
+    #if the input matches the regular expression (re.compile(reHello1).match(input)):
     if (groupHello1 != None):
         # Then search for the first capturing group and extract it.
         # Then, use it to construct the string "Hello, CAPTUREGROUP1!"
         # and put it in the output variable.
         output = "Hola, " + groupHello1.group(1) + ". ¿Cómo estás?"
     
-    elif (stateofMind2 != None):
-        if (stateofMind2.group(1) !=None):
-            output = "¿Porqué no estás " + stateofMind2.group(2) + "?"
+    elif (stateofMind2 != None):#checks if the input matches the regular expression for state of mind verbs
+        if (stateofMind2.group(1) !=None):#checks if the first capturing group is not None, which means that the user said "no estoy"
+            output = "¿Porqué no estás " + stateofMind2.group(2) + "?"#adds ""¿Porqué noestás " plus the second capturing group to the output
         else:
-            output = "¿Porqué estás " + stateofMind2.group(2) + "?"
+            output = "¿Porqué estás " + stateofMind2.group(2) + "?"#adds "¿Porqué estás " plus the second capturing group to the output
 
-    elif (soyVerb3 != None):
-        if (soyVerb3.group(1) !=None):
+    elif (soyVerb3 != None):#checks if the input matches the regular expression for soy verbs
+        if (soyVerb3.group(1) !=None):#checks if the first capturing group is not None, which means that the user said "no soy"
             output = "¿Porqué no eres " + soyVerb3.group(2) + "?"
         else:
             output = "¿Porqué eres " + soyVerb3.group(2) + "?"
     
   
-    elif (family4 != None):
-        output = "Cuéntame más de tu " + family4.group(1) + "."
+    elif (family4 != None):#checks if the input matches the regular expression for sentances with family member names
+        output = "Cuéntame más de tu " + family4.group(1) + "."#adds "Cuéntame más de tu " plus the family member name to the output
     
 
-    elif (modalVerb5 != None):
-        verb = modalVerb5.group(2)
-        output = "¿Porqué "
+    elif (modalVerb5 != None):#checks if the input matches the regular expression for modal verbs
+        verb = modalVerb5.group(2)#variable for deciding which of the three verbs (quiero, debo, or puedo) is in the sentance
+        output = "¿Porqué "#variable for the output, which always begins with "¿Porqué "
 
-        if modalVerb5.group(1) != None:
-            output = output + "no "
-        
-        if verb == "quiero" or verb == "Quiero":
-           output = output + "quieres "
-        elif verb == "debo" or verb == "Debo":
+        if modalVerb5.group(1) != None:#checks if the first capturing group is not None, which means that there is a negation in the sentance
+            output = output + "no "#adds "no " to the output
+            
+        if verb == "quiero" or verb == "Quiero":#checks if the verb is "quiero" or "Quiero"
+           output = output + "quieres "#adds corresponding form of verb to output
+        elif verb == "debo" or verb == "Debo":#checks if the verb is "debo" or "Debo"
             output = output + "debes "
-        elif verb == "puedo" or verb == "Puedo":
+        elif verb == "puedo" or verb == "Puedo":#checks if the verb is "puedo" or "Puedo"
             output = output + "puedes "
 
-        if modalVerb5.group(3) != None:
-            output = output + modalVerb5.group(3)
+        if modalVerb5.group(3) != None:#checks to see if there is a next word after the verb
+            output = output + modalVerb5.group(3)#adds the next word to the output (or just the root of the next word if there is a "me")
        
-        if modalVerb5.group(4) == None:
-            output = output + " "
+        if modalVerb5.group(4) == None:#if there is not a "me" ending on the verb
+            output = output + " "#add a space to the word after the modal verb
+
+        if modalVerb5.group(4) != None:#if there is a "me" ending on the verb
+            output = output + "te "#add "te " to the output, which is the corresponding form of "me" for the second person
         
-        if modalVerb5.group(4) != None:
-            output = output + "te "
-        
-        if modalVerb5.group(5) != None:
-            output = output + modalVerb5.group(5) + "?"
+        if modalVerb5.group(5) != None:#accounts for all other words left in the sentance, excluding punctuation
+            output = output + modalVerb5.group(5) + "?"#adds the rest of the sentance to the output, plus a question mark at the end
 
 
-    elif (thoughtsHopes6 != None):
+    elif (thoughtsHopes6 != None):#checks if the input has the word "pienso" or "espero"
         if thoughtsHopes6.group(1) == "pienso" or thoughtsHopes6.group(1) == "Pienso":
             output = "¿Porqué piensas eso?"
         else:
             output = "¿Porqué esperas eso?"
 
-    elif (handleAlways7 != None):
+    elif (handleAlways7 != None):#checks if the input has the word "siempre"
         output = "¿Puedes darme un ejemplo específico?"
 
-    elif (handleInsults8 != None):
+    elif (handleInsults8 != None):#checks if the input has any insults
         output = "¡Hey, sin insultos! Cálmate y cuéntame más."
 
-    else:
+    else:#all other statements
          output = "Cuéntame más."
 
     return output
