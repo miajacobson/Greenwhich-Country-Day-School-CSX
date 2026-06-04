@@ -1,0 +1,152 @@
+Post Office HTML Assignment
+Mia Jacobson
+Due 11/01/23
+
+<!DOCTYPE html><!--defines doctype as html form-->
+<html>
+<head>
+    <title>Simple Form</title>
+</head>
+<body>
+    <h1>Post Office Calculator</h1><!-- makes title'-->
+
+<form id="myForm">
+        <label>Length:</label>                                      <!-- makes a label appear with the text 'Label:'-->
+        <input type="text" id="length" name="length" value="4"><br>
+        <label>Height:</label>                                      <!-- makes a label appear with the text 'Height:'-->
+        <input type="text" id="height" name="height" value="4"><br>
+        <label>Width:</label>                                       <!-- makes a label appear with the text 'Width:'-->
+        <input type="text" id="width" name="width" value=".009"><br>
+        <label>Starting Zip:</label>                                <!-- makes a label appear with the text 'Starting Zip:'-->
+        <input type="text" id="startingzip" name="startingzip" value="02893"><br>
+        <label>Ending Zip:</label>                                  <!-- makes a label appear with the text 'Ending Zip:'-->
+        <input type="text" id="endingzip" name="endingzip" value="08596"><br>
+      </form><br>
+
+      <button type="button" onclick="the_main()">Calculate!</button><!-- makes a button appear with the text 'Calculate!'-->
+      <p id="message"></p>
+
+      <img src="postofficepic.jpg" alt=" mailing packages" width="450" height="300"><!-- makes a picture appear with the dimensions 450"x300"-->
+
+    <script>
+
+        function the_main() {  //calls main function
+           
+            //defines all variables used in the program
+            var length = parseFloat(document.getElementById("length").value); 
+            var height = parseFloat(document.getElementById("height").value); 
+            var width = parseFloat(document.getElementById("width").value);
+            var starting_zip = parseFloat(document.getElementById("startingzip").value);
+            var ending_zip = parseFloat(document.getElementById("endingzip").value);
+
+            //converts variables into interperatable numerical values
+            length = parseFloat(length)
+            height = parseFloat(height)
+            width = parseFloat(width)
+            starting_zip = parseFloat(startingzip)
+            ending_zip = parseFloat(endingzip)
+            
+            postage_class = getsize(length, height, width)  //calls getsize function
+            
+            //tells what to say if the package is unmailable
+            if (postage_class == "NO") 
+            {
+                const message = document.getElementById("message");
+
+                 message.innerHTML = "UNMAILABLE"
+            }
+
+            else{// process for what to do when the package is mailable
+            zone_travel = Math.abs(get_zip(ending_zip) - get_zip(starting_zip))
+            cost = calculate(postage_class, zone_travel)
+            const message = document.getElementById("message");
+          
+            cost = cost.toString()   
+            
+            //cost formatting
+            if (cost.substring(0,1) == "0")                       
+                cost = cost.substring(1)
+
+            if (cost.length == 2)
+                cost = cost + "0"
+
+
+            message.innerHTML = cost
+            }
+            
+        }        
+
+        function getsize(length, height, width) { 
+        //getsize - returns an integer representing correct package type
+        //zip - parameter holding package type requirements to determine
+        //returns proper package type based on passed parameter
+        
+        //routine below determines package type  
+
+            if ((length >= 3.5 && length <= 4.25) && (height >= 3.5 && height <= 6) && (width >= .007 && width <= .016)) { 
+                post = "regular pc"; 
+            } else if ((length > 4.25 && length < 6) && (height > 6 && height < 11.5) && (width >= .007 && width <= .015)) {
+                post =  "large pc";
+            } else if ((length >= 3.5 && length <= 6.125) && (height >= 5 && height <= 11.5) && (width > .016 && width < .25)) { 
+                post =  "envp";
+            } else if ((length > 6.125 && length < 24) && (height >= 11 && height <= 18) && (width >= .25 && width <= .5)) { 
+                post =  "large envp"
+            } else if (((length > 24) || (height > 18) || (width > .5)) && (length + length + width + width + height + height <= 84)) { 
+                post = "pkg";
+            } else if (((length > 24) || (height > 18) || (width > .5)) && ((length + length + width + width + height + height > 84) && (length + length + width + width + height + height <= 130))){ 
+                post =  "large pkg"; 
+            } else {
+                post = "NO"
+            }
+            return post
+
+        }
+
+        function get_zip(zip) {
+
+        //getzip - returns an integer representing a zone
+        //zip - parameter holding zip code to determine
+        //returns proper zone based on passed parameter
+        
+        //routine below determines a zone
+            if (zip >= 1 && zip<= 6999) {
+                return  1;
+            } else if (zip >= 7000 && zip <= 19999) {
+                return  2;
+            } else if (zip >= 20000 && zip <= 35999) {
+                return  3;
+            } else if (zip >= 36000 && zip <= 62999) {
+                return  4;
+            } else if (zip >= 63000 && zip <= 84999) {
+                return  5;
+            } else if (zip >= 85000 && zip <= 99999) {
+                return  6;
+            }
+
+        }
+
+        function calculate(postage_class, zone_travel) {
+        //calculate - returns an integer representing a cost
+        //postage_class, zone_travel - parameters holding cost to determine
+        //returns proper cost based on passed parameter
+        
+        //routine below determines a cost
+            if (postage_class == ("regular pc")) {
+                cost = .20 + .03 * zone_travel;
+            } else if (postage_class == ("large pc")) {
+                cost = .37 + .03 * zone_travel;
+            } else if (postage_class == ("envp")) {
+                cost = .37 + .04 * zone_travel;
+            } else if (postage_class == ("large envp")) {
+                cost = .60 + .05 * zone_travel;
+            } else if (postage_class == ("pkg")) {
+                cost = 2.95 + .25 * zone_travel;
+            } else if (postage_class == ("large pkg")) {
+                cost = 3.95 + .35 * zone_travel;
+            }
+            return cost
+        }
+
+    </script>
+</body>
+</html>

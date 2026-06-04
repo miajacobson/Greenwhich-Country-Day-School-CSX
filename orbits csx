@@ -1,0 +1,63 @@
+#Orbits Project- Kepler's Laws
+#Mia Jacobson
+
+import matplotlib.pyplot as plt
+import matplotlib.animation as animation
+import matplotlib.patches as patches
+
+
+# initial conditions
+global moon_ai_x, moon_ai_y, moon_vi_x, moon_vi_y, moon_position_x, moon_position_y # makes these variables available anywhere in this script
+moon_position_x = 384400 # c: 0, how far the moon is from the earth
+moon_position_y = 0 #moon starts on same line of sun (starting position lies on the x-axis)
+moon_vi_x = 0 # moon initial velocity in the x direction
+moon_vi_y = 1.022 # c: how fast the moon moves around the earth km/h
+moon_ai_x = 0 # moon initial acceleration in the x direction
+moon_ai_y = 0 # moon initial acceleration in the y direction
+gravity_constant = 6.6743E-20 #add here- why is it E-20 not E-11?
+earth_mass = 5.9722E24 # c:
+delta_t = 5000
+
+trail_x, trail_y = [], [] #sets up open lists for trail coordinates of the orbiting object
+
+def update(frame): # updates moon attributes as motion continues
+
+    global moon_ai_x, moon_ai_y, moon_vi_x, moon_vi_y, moon_position_x, moon_position_y, fig, ax, gravity_constant, earth_mass, delta_t, trail_x, trail_y
+    ax.cla() # clears graph
+    distance = abs((moon_position_x**2 + moon_position_y**2)**0.5) # pythagorean theorem to find distance between earth and moon
+    print (distance)
+    moon_ai_x = (-1*gravity_constant*earth_mass*moon_position_x)/(moon_position_x**2+moon_position_y**2)**1.5 # calculates moon acceleration in x direction
+    moon_ai_y = (-1*gravity_constant*earth_mass*moon_position_y)/(moon_position_x**2+moon_position_y**2)**1.5 # calculates moon acceleration in y direction
+    moon_vi_x += moon_ai_x*delta_t # calculates moon velocity in x direction
+    moon_vi_y += moon_ai_y*delta_t # calculates moon velocity in y direction
+    moon_position_x += moon_vi_x*delta_t # calculates moon position in x direction
+    moon_position_y += moon_vi_y*delta_t # calculates moon position in y direction
+
+    #plotting objects on graph
+
+    ax.plot(0, 0, "o", color = "g", label="earth") # plot instructions for earth
+    ax.plot(moon_position_x, moon_position_y, "o", color = "gray", label="moon") # plot instructions for moon
+    ax.set_facecolor('black') # graph background color
+    plt.title("Moon's Orbit Around Earth by Mia Jacobson") # graph title
+
+    #adds base ellipse shape to graph to prove path of moon is an ellipse
+    ellipse = patches.Ellipse((0, 0), 767600, 768800, angle=90, edgecolor='r', facecolor='none', linestyle='--')
+    ax.add_patch(ellipse)
+
+    #graph set up
+    ax.set_xlim (-500000,500000) # limit of x-axis
+    ax.set_ylim (-500000,500000) # limit of y-axis
+    ax.set_aspect('equal') # makes x and y axis proportional to each other
+    ax.legend() # displays legend on graph
+
+    #update for trail line behind ball
+    trail_x += [moon_position_x]
+    trail_y += [moon_position_y]
+    ax.plot(trail_x, trail_y, linewidth=.5)
+    plt.text(-450500,-450500, f'Speed: {(moon_vi_x**2 + moon_vi_y**2)**.5}',fontsize=6.5, color="white")# calculates speed(magnitude of velocity)
+
+
+#bring to life
+fig, ax = plt.subplots() # puts together elements of 1)object and 2)graph attributes, to create an animation
+animate = animation.FuncAnimation (fig=fig, func=update, frames=500, interval=10) # animation graphics
+plt.show() # runs animation pop-up window
