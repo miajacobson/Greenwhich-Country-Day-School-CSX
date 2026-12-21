@@ -1,0 +1,1347 @@
+{
+  "IranSchoolStrike_CNN_2026": {
+    "byline": "Zachary Cohen, Thomas Bordeaux, Gianluca Mezzofiore",
+    "title": "US strike likely hit a school in Iran due to outdated intelligence, sources briefed on initial findings say",
+    "section": "politics",
+    "month": 3,
+    "source": "cnn",
+    "length": 4898,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 19.35,
+            "end": 4898
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 8.2,
+            "end": 107
+          },
+          {
+            "start": 0,
+            "code": 8.1,
+            "end": 107
+          },
+          {
+            "start": 184,
+            "code": 8.0,
+            "end": 710
+          },
+          {
+            "start": 710,
+            "code": 6.0,
+            "end": 1829
+          },
+          {
+            "start": 1829,
+            "code": 13.0,
+            "end": 2196
+          },
+          {
+            "start": 2196,
+            "code": 8.0,
+            "end": 3358
+          },
+          {
+            "start": 3358,
+            "code": 6.0,
+            "end": 3604
+          },
+          {
+            "start": 3604,
+            "code": 8.0,
+            "end": 4898
+          }
+        ]
+      }
+    },
+    "day": 11,
+    "page": null,
+    "text": "Sources: US strike likely hit a school in Iran due to outdated intelligence\nThe US military accidentally struck an Iranian elementary school, in an attack that state media\nsaid killed at least 168 children and 14 teachers, likely due to outdated information about a\nnearby naval base, according to two sources briefed on the preliminary findings of an ongoing\nmilitary investigation.\nThe February 28 strike on the Shajareh Tayyiba school in Minab occurred while the US military\nwas conducting strikes on a neighboring Islamic Revolutionary Guard Corps (IRGC) facility, the\ninitial investigation found.\nUS Central Command created target coordinates for the strike using outdated information\nprovided by the Defense Intelligence Agency, which contributed to the mistake, the sources\nbriefed on the preliminary findings told CNN.\nIn response to a request for comment, a Defense Intelligence Agency spokesperson said, \"The\nincident is under investigation; we defer to the Pentagon for further comment.\" A spokesperson\nfor US Central Command also declined to comment on the preliminary findings, citing the\nongoing investigation.\nSatellite imagery from 2013 showed that the school and the IRGC base were once part of the\nsame compound. But images from 2016 revealed that a fence had been erected to separate the\nschool from the rest of the base, and that a separate entrance to the school had been built. In\nDecember 2025, imagery showed dozens of people in the school's courtyard apparently\nplaying.\nReuters first reported that military investigators believed it likely the US was behind the strike,\nand the New York Times first reported Wednesday that the reason was due to outdated data.\nThe investigation remains ongoing.\nPresident Donald Trump said Wednesday that he was unaware of the reports that an ongoing\nmilitary investigation had found, at least preliminarily, that the United States was responsible for\na deadly strike on a school in southern Iran.\n\"I don't know about that,\" Trump said when asked by CNN's Kristen Holmes about the reports\nand whether he accepted responsibility.\nThe initial investigative findings raise additional questions about what led to the strike on the\nschool and who was ultimately responsible.\nMultiple sources told CNN the preliminary investigation is consistent with what had become\nincreasingly obvious as new evidence continued to emerge publicly in recent days: The US\nmilitary conducted the strike.\nVideo geolocated by CNN as filmed from a nearby construction site and released by Mehr\nNews, a semi-official Iranian news agency, shows a munition that experts said is consistent with\nan American BGM or UGM-109 Tomahawk Land Attack Missile (TLAM) striking a location inside\nthe IRGC base on February 28. As the camera pans to the right, a huge plume of smoke can be\nseen from the direction of the Shajareh Tayyiba school.\nTrump had previously asserted that Iran might be to blame for the strike, though when pressed\non why no one in his own administration seemed to be publicly supporting that claim, he\nresponded, \"Because I just don't know enough about it.\"\n\"As the New York Times acknowledges in its own reporting, the investigation is still ongoing,\"\nWhite House press secretary Karoline Leavitt told CNN.\nDefense Secretary Pete Hegseth said on Tuesday the strike will be \"thoroughly\" investigated,\nadding the US has \"attempted in every way possible to avoid civilian casualties.\"\nHe accused Iran, meanwhile, of targeting civilians \"indiscriminately.\"\nMissile debris that Iranian officials claim was recovered from the deadly strikes appeared to be\nfrom an American Tomahawk cruise missile, a CNN analysis previously found.\nFour photographs of the fragments were shared on Telegram by Iran's state broadcaster, IRIB,\nwith the caption claiming they were remnants from the strike. It was not possible to confirm\nwhether the fragments, pictured on a table in front of the ruined school building, were from the\nschool strike, a strike on the neighboring Islamic Revolutionary Guard Corps (IRGC) naval base\nor elsewhere.\nThey do, however, appear to be consistent with a US-made Tomahawk cruise missile,\naccording to a CNN review and expert analysis.\nThe Pentagon classifies the missiles as precision-guided munitions. Multiple buildings at the\nbase appear to have been struck by precision missiles.\nTrump pushed back against the suggestion the US had carried out the strike in a news\nconference Monday in which he claimed Iran also had Tomahawk missiles. The cruise missiles,\nproduced by US defense contractor Raytheon, are held by only a small group of US allies\nauthorized to purchase them. Even Israel, one of Washington's closest partners, does not\npossess them, and multiple munitions experts confirmed to CNN that Iran does not have them\neither."
+  },
+  "IranSchoolStrike_NYT_2026": {
+    "byline": "Ashley Ahn",
+    "title": "Families of Iranian Children Killed in School Airstrike Pen Letter to Pope",
+    "section": "world/middleeast",
+    "month": 4,
+    "source": "new york times",
+    "length": 3819,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 19.35,
+            "end": 3819
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 3.2,
+            "end": 74
+          },
+          {
+            "start": 0,
+            "code": 3.1,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "code": 3.0,
+            "end": 319
+          },
+          {
+            "start": 319,
+            "code": 8.0,
+            "end": 622
+          },
+          {
+            "start": 622,
+            "code": 3.0,
+            "end": 1474
+          },
+          {
+            "start": 1474,
+            "code": 10.0,
+            "end": 2082
+          },
+          {
+            "start": 2082,
+            "code": 13.0,
+            "end": 2759
+          },
+          {
+            "start": 2759,
+            "code": 14.0,
+            "end": 3123
+          },
+          {
+            "start": 3123,
+            "code": 8.0,
+            "end": 3819
+          }
+        ]
+      }
+    },
+    "day": 25,
+    "page": null,
+    "text": "The families of more than a hundred children killed when a missile struck an elementary school\nin Iran have penned a letter of grief and gratitude to Pope Leo XIV, who has repeatedly\ncriticized the loss of innocent lives in the war with Iran.\nAn investigation by the U.S. military determined that the United States was responsible for the\nTomahawk missile that destroyed the Shajarah Tayyebeh elementary school in the town of\nMinab, on Feb. 28, the first day of the war, killing 175 people, according to the preliminary\nfindings of the inquiry.\nThe authors of the letter, which was published by Iranian state media on April 19, called\nthemselves \"the fathers and mothers of 168 children who, these days, instead of hugging the\nwarm bodies of our children, are clutching their burned bags and bloody notebooks to our\nchests.\"\nThe letter thanked the pontiff for being the \"the voice for our voiceless children,\" and then urged\nhim to keep promoting peace and dialogue in the hope that no other parent would have to suffer\nthe loss of a child in the fighting.\n\"Our children will never return home to build a brighter future, but it is the prayer of us grieving\nparents that your message to lay down the weapons be heard, at a time when the United States\nand the Israeli regime fuel the flames of these atrocities with their excessive demands,\" the\nauthors wrote, according to Iranian state media.\nOn Thursday, during his flight back to Rome after an 11-day trip to Africa, Leo said that he had\nseen the letter and used it to call attention to the loss of innocent lives in the conflict. At least\n1,665 civilians had been killed in Iran, according to the Human Rights Activists News Agency.\nThe families \"speak about how they have lost their children, who died in that event,\" the pope\nsaid to reporters, referring to the airstrike on the school. \"The issue is not whether there is\nregime change or not; the issue is how to promote the values we believe in without the death of\nso many innocent people.\"\nOn Saturday, President Trump called off a trip by two of his top negotiators, who had planned to\ntravel to Pakistan for peace talks. Iran and the United States have been locked in a stalemate\nover the Strait of Hormuz, where both sides are blockading ships, as a truce between Israel and\nLebanon has been teetering because of clashes between Israel and Hezbollah, an Iran-backed\nmilitia.\n\"We do not know where things are heading,\" Leo said on Thursday, referring to the on-again-\noff-again peace talks. \"This chaotic, critical situation for the global economy has been created,\nbut there is also an entire population in Iran of innocent people suffering because of this war.\"\nThe American-born pontiff has been one of the world's most powerful and vocal critics of the\nwar, angering President Trump, who has called Leo \"weak on crime\" and \"terrible for foreign\npolicy.\" Vice President JD Vance, who is a Catholic, also waded into the theological fight,\nattempting to justify the U.S. and Israeli military campaign in Iran as a just cause.\nMr. Trump has tried to sidestep blame for civilian deaths in Iran and other places touched by the\nwar. At one point, before the preliminary results of the military inquiry became public, the\npresident even briefly blamed Iran for the strike on the elementary school.\nThe American investigation said the strike stemmed from a targeting mistake by the U.S.\nmilitary, which was conducting attacks on an adjacent base operated by the Islamic\nRevolutionary Guards Corps, according to the preliminary findings. Officers used outdated data\nwhen they were planning strikes on an adjacent Iranian military base, and the school building\nhad once been part of the base, the preliminary investigation found."
+  },
+  "IranSchoolStrike_FoxNews_2026": {
+    "byline": "Morgan Phillips, Efrat Lachter",
+    "title": "Hegseth announces Pentagon probe into deadly strike on Iranian school",
+    "section": "politics",
+    "month": 3,
+    "source": "fox news",
+    "length": 6324,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 17.35,
+            "end": 6324
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 6.2,
+            "end": 69
+          },
+          {
+            "start": 0,
+            "code": 6.1,
+            "end": 69
+          },
+          {
+            "start": 183,
+            "code": 6.0,
+            "end": 414
+          },
+          {
+            "start": 414,
+            "code": 8.0,
+            "end": 798
+          },
+          {
+            "start": 798,
+            "code": 6.0,
+            "end": 2007
+          },
+          {
+            "start": 2007,
+            "code": 8.0,
+            "end": 3159
+          },
+          {
+            "start": 3159,
+            "code": 8.0,
+            "end": 5104
+          },
+          {
+            "start": 5104,
+            "code": 2.0,
+            "end": 6324
+          }
+        ]
+      }
+    },
+    "day": 13,
+    "page": null,
+    "text": "Secretary of War says CENTCOM has appointed a senior officer to lead review into Feb 28\nstrike on girls' school\nThe Pentagon said Friday it has opened a formal command investigation into the Feb. 28 strike\nin Minab, Iran, where Iranian regime officials claim dozens of children were killed in a strike at a\nschool beside a military compound.\nQuestions continue to mount about possible U.S. involvement in the strike, the intelligence used\nbefore it and whether Iran placed military assets near civilians to shield them or weaponize\npotential casualties.\nSecretary of War Pete Hegseth said at a Pentagon briefing that U.S. Central Command\n(CENTCOM) has appointed a senior officer from outside the command to lead the review.\n\"CENTCOM has designated an investigating officer to complete a command investigation,\"\nHegseth said, noting that the investigator is a general officer. \"The command investigation will\ntake as long as necessary to address all the matters surrounding this incident.\"\n\"There's only one entity in this conflict, between us and Iran, that never targets civilians, literally\nnever target civilians,\" he said, defending U.S. targeting procedures while the investigation\nunfolds. \"We will investigate. We'll get to the truth and we'll share it when we have it.\"\nThe strike has drawn scrutiny as the investigation continues without answers.\nIf U.S. forces carried out the attack, it would raise questions about how American military\nplanners assess civilian risk in densely populated areas and whether safeguards designed to\nprevent unintended casualties functioned as intended in the opening phase of a high-intensity\nconflict.\nCENTCOM, the military department tasked with overseeing the U.S. operation in Iran and all\nMiddle East operations, has declined to confirm whether American forces launched the missile,\nsaying only that \"it would be inappropriate to comment given the incident is under investigation.\"\nIranian-American journalist Banafsheh Zand, who has been following the reporting in Iran,\npointed to the school that has been there for more than a decade, reported affiliation with Iran's\nmilitary.\n\"The school itself was for the children of the (Islamic Revolutionary Guard Corps) Navy, and it\nspeaks volumes to where the place was and how they use civilian shields,\" she said.\nThe use of human shields is against international humanitarian law.\nWhile the regime claims between 168 fatalities and 180 fatalities, mostly girls between the ages\nof 7 and 12, along with teachers and parents from the school, Zand told Fox News Digital that\nthere has been no independent confirmation of the reported casualty figures.\n\"There is no confirmation on the number of people, from anyone other than regime sources,\"\nshe said. \"Some people in the area said it was 65 boys. Sixty-five boys? What are 65 boys\ndoing in a girls' school at 10:30 on a Saturday morning?\"\nAddressing satellite images that appear to show newly dug graves, Zand added: \"The number\nof graves are not in keeping with the number of people that they claim is dead. It doesn't match\nup.\"\nThe U.S. government has not confirmed the death toll.\nPreliminary findings from U.S. officials suggest the strike was likely carried out by American\nforces, The New York Times reported Wednesday, though the investigation remains ongoing.\nRetired Vice Adm. Kevin Donegan, who previously commanded U.S. Naval Forces Central\nCommand and the U.S. 5th Fleet, cautioned against getting ahead of the full review and said\nU.S. targeting doctrine is designed to prevent civilian tragedies, including legal review and\ncollateral damage assessments before a strike is approved.\n\"We actually have judge advocates that sit there and help us through the process of targeting,\"\nDonegan told Fox News Digital.\n\"War isn't precise,\" Donegan said. \"Mistakes can be made, and they can happen anywhere in\nthe chain of events.\"\nWes Bryant, the Pentagon's former chief of civilian harm assessments, said his office, the\nCivilian Protection Center of Excellence, was tasked with advising commanders on targeting\nand ways to mitigate civilian harm but had been severely curtailed over the past year.\nBryant said that taken together, the available evidence strongly suggests U.S. involvement.\n\"All evidence, at this point, points to a U.S. strike,\" Bryant told Fox News Digital.\n\"I'm leaning more toward that this is complete misidentification,\" from the U.S., he said, arguing\nthat the likely issue would be a failure to properly vet or update targeting information rather than\na random malfunction.\nWhite House spokesperson Anna Kelly told Fox News Digital, \"This investigation is ongoing. As\nwe have said, unlike the terrorist Iranian regime, the United States does not target civilians.\"\nFormer National Security Council official Javed Ali, now a professor at the Gerald R. Ford\nSchool of Public Policy, told Fox News Digital the central question is the quality of intelligence\nthat informed the strike decision.\n\"Clearly something went wrong,\" Ali said.\nBryant said the Pentagon's Civilian Protection Center of Excellence and broader civilian harm\nmitigation enterprise were scaled back in 2025, reducing the number of personnel available to\nconduct investigations into civilian harm.\nAnalysts say when civilian casualties occur during precision strikes, the explanations generally\nfall into three categories: intelligence failure, technical malfunction or human error.\nIf an investigation ultimately finds negligence or a breakdown in targeting procedures, the U.S.\nmilitary has a precedent for imposing consequences.\nBryant pointed to the 2015 U.S. strike on a hospital in Kunduz, Afghanistan, that killed dozens of\npatients and medical staff at a facility operated by Doctors Without Borders, the international\nhumanitarian medical charity.\nA U.S. military investigation later concluded that airstrike was \"a tragic and avoidable accident\"\ncaused primarily by human error and procedural failures, with the medical facility mistakenly\nidentified as a combat target.\n\"In that case, a couple of different commanders were removed,\" Bryant said, noting that\naccountability can range from administrative measures to the revocation of certifications,\ndepending on findings."
+  },
+  "IranSchoolStrike_NYPost_2026": {
+    "byline": "Ryan King",
+    "title": "Trump blames Iran for deadly attack on girls' school: 'They have no accuracy'",
+    "section": "us-news",
+    "month": 3,
+    "source": "new york post",
+    "length": 2260,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 17.35,
+            "end": 2260
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 13.2,
+            "end": 77
+          },
+          {
+            "start": 0,
+            "code": 13.1,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "code": 13.0,
+            "end": 471
+          },
+          {
+            "start": 471,
+            "code": 6.0,
+            "end": 627
+          },
+          {
+            "start": 627,
+            "code": 8.0,
+            "end": 1337
+          },
+          {
+            "start": 1337,
+            "code": 8.0,
+            "end": 1801
+          },
+          {
+            "start": 1801,
+            "code": 14.0,
+            "end": 2260
+          }
+        ]
+      }
+    },
+    "day": 8,
+    "page": null,
+    "text": "President Trump blamed Iran for the deadly strike on a girls' elementary school in the country\nfollowing reports saying the US was responsible.\n\"We think it was done by Iran because they're very inaccurate with their munitions,\" Trump told\nreporters onboard Air Force One en route to the Shield of Americas summit in Florida Saturday.\n\"They have no accuracy, whatsoever. It was done by Iran.\"\nSecretary of War Pete Hegseth, who stood beside Trump on the flight, added, \"We're still\ninvestigating.\n\"But the only side that targets civilians is Iran.\"\nDuring the first day of the joint US-Israeli strikes against Iran on Feb. 28, Shajarah Tayyebeh\nGirls' School in southern Iran was struck, with Iranian officials claiming the death toll was over\n180 people.\nUnverified claims from Iranian state media say that 168 children and 14 teachers were killed in\nthe strike.\nThe school was attached to a military compound tied to the Islamic Revolutionary Guard Corps\nand previously served as an IRGC headquarters facility, the Wall Street Journal reported.\nSatellite imagery from 2013 showed the school and the IRGC facility were once part of the\nsame base, CNN reported.\nImagery from last December indicates it had a school's courtyard and showed people paying\nthere.\nMultiple reports, including from the Wall Street Journal, said based on satellite imagery and\nother evidence, the US is likely responsible for that attack.\nImagery and data out of Iran are limited due to the theocratic regime's internet blackout, which\nmakes it difficult for independent groups to assess the strike.\nThus far, neither side has taken responsibility for what appears to be the deadliest strikes that\nhit civilians since the war with Iran broke out.\nThe school is located in Minab, which is not far from the Strait of Hormuz, a critical chokepoint,\nwhere about a fifth of the world's seaborne oil flows through annually.\nIran has blamed both the US and Israel for the deadly strikes. Israeli officials were not aware of\nthe country carrying out strikes in the area, the Wall Street Journal reported.\nEarlier this week, White House press secretary Karoline Leavitt said the Department of War was\ninvestigating."
+  },
+  "ICEMinneapolis_NYPost_2026": {
+    "byline": "Alex Oliveira, Caitlin McCormack",
+    "title": "Renee Nicole Good identified by mother as woman fatally shot by ICE agent in Minneapolis after she drove car at officer",
+    "section": "us-news",
+    "month": 1,
+    "source": "new york post",
+    "length": 3565,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3565
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 10.2,
+            "end": 119
+          },
+          {
+            "start": 0,
+            "code": 10.1,
+            "end": 119
+          },
+          {
+            "start": 120,
+            "code": 10.0,
+            "end": 1338
+          },
+          {
+            "start": 1338,
+            "code": 7.0,
+            "end": 1716
+          },
+          {
+            "start": 1716,
+            "code": 7.0,
+            "end": 2253
+          },
+          {
+            "start": 2253,
+            "code": 8.0,
+            "end": 2830
+          },
+          {
+            "start": 2830,
+            "code": 13.0,
+            "end": 3343
+          },
+          {
+            "start": 3343,
+            "code": 8.0,
+            "end": 3565
+          }
+        ]
+      }
+    },
+    "day": 7,
+    "page": null,
+    "text": "The woman gunned down by an ICE agent in Minneapolis has been identified as 37-year-old\nRenee Nicole Good, who described herself as a mother, a wife and a poet.\nGood was identified by her mom hours after she was shot and killed when she clipped an ICE\nagent with her car during a protest against the federal agents, the Star Tribune reported.\n\"Renee was one of the kindest people I've ever known,\" her mother, Donna Ganger, told the\nnewspaper.\nGood was the mom of a 6-year-old boy and had recently moved to the neighborhood with her\nwife and son, according to her distraught spouse and a neighbor who spoke to the Tribune. She\nwas killed just blocks from her home, the outlet reported.\nHer young son was left an orphan by the shooting, according to his shaken grandfather.\nThe child's father, a comedian to whom Good was previously married, died in 2023, also at age\n37.\n\"There's nobody else in his life,\" the boy's paternal grandfather told the local publication, adding\nhe'd do whatever it takes \"to come and get my grandchild.\"\nIn addition to being a mom, Good was a \"writer and poet\" who graduated from Old Dominion\nUniversity, where she studied creative writing. She was originally from Colorado Springs.\nVideo appeared to show her Honda Pilot making contact with an ICE agent as he opened fire.\nPresident Trump and other officials have said Good's killing was justified as the officer was\nacting in self-defense.\nHer mom added: \"She was extremely compassionate. She's taken care of people all her life.\nShe was loving, forgiving and affectionate. She was an amazing human being.\"\nGood was among several people who allegedly blocked the street with their vehicles to prevent\nthe agents from moving, according to the Department of Homeland Security.\nAgents got out of their blocked truck and ordered the woman to move her SUV, at which point\nshe sped toward one of the officers, pushing him with her vehicle, feds alleged. As he spun\ntoward the driver's window, he fired three shots into the car, footage from numerous angles\nshows.\nShe was shot at least once in the head, and later pronounced dead at the hospital.\nThe Department of Homeland Security called her a domestic terrorist who attempted to kill\nfederal agents.\n\"One of these violent rioters weaponized her vehicle, attempting to run over our law\nenforcement officers in an attempt to kill them — an act of domestic terrorism,\" DHS assistant\nsecretary for public affairs Tricia McLaughlin wrote on X.\nGood's mother, however, was baffled by the idea of her being involved in an ICE protest, saying\nshe was \"not part of anything like that at all.\"\nHer SUV swiftly crashed into a row of parked cars as onlookers screamed in horror.\nLocal leaders did not hide their outrage over the killing as the footage began to spread.\n\"To ICE, get the f-k out of Minneapolis. We do not want you here,\" Minneapolis Mayor Jacob\nFrey said during a fiery press conference after the shooting.\nGov. Tim Walz called the DHS' explanation of the shooting \"propaganda.\"\n\"I've seen the video. Don't believe this propaganda machine,\" Walz wrote on X. \"The state will\nensure there is a full, fair, and expeditious investigation to ensure accountability and justice.\"\nThe shooting came as the DHS was engaged in an enormous immigration operation in\nMinnesota, partially spurred by allegations of multibillion-dollar federal fraud schemes allegedly\ncarried out largely by illegal immigrants."
+  },
+  "ICEMinneapolis_FoxNews_2026": {
+    "byline": "Stepheny Price, Alexandra Koch, Bill Melugin",
+    "title": "Who was Renee Nicole Good, woman killed in Minneapolis ICE shooting?",
+    "section": "us",
+    "month": 1,
+    "source": "fox news",
+    "length": 4023,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 17.35,
+            "end": 4023
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 7.2,
+            "end": 68
+          },
+          {
+            "start": 0,
+            "code": 7.1,
+            "end": 68
+          },
+          {
+            "start": 307,
+            "code": 7.0,
+            "end": 766
+          },
+          {
+            "start": 766,
+            "code": 13.0,
+            "end": 1401
+          },
+          {
+            "start": 1401,
+            "code": 10.0,
+            "end": 1932
+          },
+          {
+            "start": 1932,
+            "code": 8.0,
+            "end": 3391
+          },
+          {
+            "start": 3391,
+            "code": 6.0,
+            "end": 4023
+          }
+        ]
+      }
+    },
+    "day": 7,
+    "page": null,
+    "text": "City leaders have identified the woman killed during an Immigration and Customs Enforcement\noperation in Minneapolis Wednesday as Renee Nicole Good, 37, and federal and local officials\noffered sharply different accounts of the shooting.\nThe fatal shooting occurred during an ICE enforcement operation in south Minneapolis,\naccording to the Department of Homeland Security, which said agents were attempting to make\narrests when Good tried to use her vehicle as a weapon against officers, prompting a federal\nagent to fire in self-defense.\nGood was pronounced dead after being struck by gunfire. The agent involved has not been\npublicly identified, and the incident remains under investigation.\nMembers of the Minneapolis City Council confirmed Good's identity in a joint statement\nWednesday, calling her \"a member of our community\" and demanding that ICE leave the city.\n\"This morning an ICE agent shot and killed Renee Nicole Good, a member of our community,\"\nthe statement said. \"Anyone who kills someone in our city deserves to be arrested, investigated,\nand prosecuted to the fullest extent of the law.\"\nThe council members said they support Minneapolis' immigrant community and accused federal\nimmigration authorities of bringing \"chaos and violence\" to the city, vowing to work with state\npartners to protect residents.\nGood's mother, Donna Ganger, told The Minnesota Star Tribune her daughter lived in the Twin\nCities with her partner and that the family was notified of her death late Wednesday morning.\n\"That's so stupid\" she was killed, Ganger told the outlet after learning details of the incident.\n\"She was probably terrified.\"\nGanger told the newspaper her daughter was not involved in protests against ICE agents and\ndescribed Good as \"one of the kindest people I've ever known,\" calling her compassionate and\ndevoted to caring for others.\nHomeland Security Secretary Kristi Noem said Wednesday evening that Good tried to run a law\nenforcement officer over with her vehicle.\nThe fatal shooting of Good, whom Noem did not name, was \"preventable,\" Noem said,\nreiterating that ICE agents were carrying out lawful enforcement operations at the time of the\nincident.\nNoem said ICE agents were conducting operations in Minneapolis when one of their vehicles\nbecame stuck in the snow due to recent weather conditions. As agents attempted to push the\nvehicle free, she said they were harassed and blocked by what she described as a group of\nagitators.\nAccording to Noem, agents approached Good's vehicle after she repeatedly blocked officers\nand impeded their work. She said ICE agents ordered Good to exit her vehicle and stop\nobstructing law enforcement, but she refused to comply.\n\"She then proceeded to weaponize her vehicle,\" Noem said, adding that Good attempted to run\nover an officer.\nNoem said the officer involved was struck by the vehicle and transported to a hospital, where he\nwas treated and later released.\nNoem again described the incident as an act of domestic terrorism and said there has been a\nrise in vehicle-ramming attacks against federal officers nationwide in recent weeks.\n\"This must stop,\" she said.\nNoem added that elected officials should denounce violence against law enforcement, arguing\nthe shooting was the result of escalating rhetoric targeting federal officers.\nFox News has learned from multiple ICE sources that none of the agents involved in the\nshooting in Minneapolis were wearing body cameras at the time of the incident.\nICE has been gradually rolling out body-worn cameras nationwide, including during recent high-\nprofile arrests, but the team involved in Wednesday's enforcement operation did not have body\ncameras equipped, the sources said.\nThe shooting comes amid heightened tensions between federal immigration authorities and\nMinneapolis officials, after DHS deployed thousands of additional officers to the area in recent\ndays, sparking protests and backlash from city leaders."
+  },
+  "ICEMinneapolis_CNN_2026": {
+    "byline": "Amanda Musa",
+    "title": "Mother of 3 who loved to sing and write poetry shot and killed by ICE in Minneapolis",
+    "section": "us",
+    "month": 1,
+    "source": "cnn",
+    "length": 4197,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 19.35,
+            "end": 4197
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 10.2,
+            "end": 84
+          },
+          {
+            "start": 0,
+            "code": 10.1,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "code": 10.0,
+            "end": 641
+          },
+          {
+            "start": 641,
+            "code": 8.0,
+            "end": 1196
+          },
+          {
+            "start": 1196,
+            "code": 10.0,
+            "end": 1970
+          },
+          {
+            "start": 1970,
+            "code": 4.0,
+            "end": 3415
+          },
+          {
+            "start": 3415,
+            "code": 13.0,
+            "end": 4197
+          }
+        ]
+      }
+    },
+    "day": 9,
+    "page": null,
+    "text": "The woman shot and killed by an Immigration and Customs Enforcement agent in Minneapolis\nwas a loving mother, a poet and a partner whose family - along with neighbors across her\nstunned city and strangers far beyond - is shocked by the circumstances surrounding her death.\nRenee Nicole Good, a 37-year-old US citizen, was killed when an ICE agent shot into her\nvehicle during an encounter Wednesday morning.\nGood's ex-husband said she had just dropped off her 6-year-old son at school when she\nencountered the ICE agents, The Associated Press reported.\nThe victim tried to \"weaponize her vehicle\" to run over an officer near an ICE vehicle stuck on a\nsnow-lined street before he opened fire, Homeland Security Secretary Kristi Noem said.\nState and local officials have strongly disputed claims the shooting, captured on video, was\ndone in self-defense as tensions exploded amid this week's deployment of some 2,000 federal\nagents as part of the latest surge in the Trump administration's nationwide immigration\nenforcement crackdown and following claims of welfare fraud in the Somali immigrant\ncommunity.\nStill, loved ones and leaders paused to remember the newcomer to Minnesota as \"an amazing\nhuman being.\"\n\"Renee was one of the kindest people I've ever known. She was extremely compassionate,\" her\nmother, Donna Ganger, told the Minnesota Star Tribune. \"She's taken care of people all her\nlife.\"\nA mother of three, Good had two children, ages 15 and 12, from her first marriage, The\nAssociated Press reported. Her 6-year-old child's father died in 2023, according to the Star\nTribune.\nAfter spending most of her life in Colorado, Good briefly moved to Kansas to live with her\nparents for a time after her husband - a military veteran - died, her father, Tim Ganger, told The\nWashington Post.\n\"She had a good life, but a hard life,\" he said. \"She was a wonderful person.\"\nGood's southside Minneapolis home still had holiday decorations on the front porch and in the\nwindow Thursday afternoon. Signs of support for Good could be seen in windows around the\nneighborhood, where she and her family had settled relatively recently, neighbors said.\nA few houses down, another neighbor, Clark Hoelscher told CNN, \"We saw her kids' sidewalk\ndrawings during the summer.\"\nHoelscher, who is also a teacher, said ICE's presence in Minneapolis was already having an\neffect before Wednesday's shooting.\n\"We have students and families who are scared to be at school,\" Hoelscher said.\n\"She was a very welcomed member of the community,\" neighbor Kimmy Hull said of Good,\nwhose home is less than a mile from where George Floyd was killed in 2020.\nGood also was a devoted Christian who took part in youth mission trips to Northern Ireland\nwhen she was younger, her ex-husband told the AP. She also loved to sing and participated in a\nchorus in high school before studying vocal performance in college, he said.\nGood attended Old Dominion University in Virginia, graduating in 2020 with an English degree,\nthe school said in a statement.\n\"May Renee's life be a reminder of what unites us: freedom, love, and peace. My hope is for\ncompassion, healing, and reflection at a time that is becoming one of the darkest and most\nuncertain periods in our nation's history,\" Old Dominion President Brian O. Hemphill said in the\nstatement.\nHours after the shooting, throngs of neighbors gathered at a vigil near the scene to remember\nGood and express their outrage at her killing. The group surrounded a makeshift shrine of\nflowers and candles and, at one point, chanted Good's name.\n\"Say it once. Say it twice. We will not put up with ICE,\" they also chanted. Some carried signs\nwith messages such as: \"Killer ICE off our streets.\"\nMinneapolis Mayor Jacob Frey, a Democrat, urged residents to remain calm in the wake of\n\"chaos\" in the city.\n\"This is a moment where all of us in Minneapolis and beyond, we can rise to the occasion,\" Frey\nsaid.\nMinnesota Gov. Tim Walz, also a Democrat, offered condolences to Good's family and vowed\nhis administration \"is going to stop at nothing to seek accountability and justice.\""
+  },
+  "ICEMinneapolis_NYT_2026": {
+    "byline": "Ernesto Londono",
+    "title": "Prosecutors Began Investigating Renee Good's Killing. Washington Told Them to Stop.",
+    "section": "us",
+    "month": 2,
+    "source": "new york times",
+    "length": 6033,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 19.35,
+            "end": 6033
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 5.2,
+            "end": 83
+          },
+          {
+            "start": 0,
+            "code": 5.1,
+            "end": 83
+          },
+          {
+            "start": 84,
+            "code": 5.0,
+            "end": 1033
+          },
+          {
+            "start": 1033,
+            "code": 13.0,
+            "end": 1784
+          },
+          {
+            "start": 1784,
+            "code": 5.0,
+            "end": 3227
+          },
+          {
+            "start": 3227,
+            "code": 13.0,
+            "end": 3753
+          },
+          {
+            "start": 3753,
+            "code": 5.0,
+            "end": 5273
+          },
+          {
+            "start": 5273,
+            "code": 2.0,
+            "end": 6033
+          }
+        ]
+      }
+    },
+    "day": 7,
+    "page": null,
+    "text": "Hours after an immigration agent fatally shot Renee Good inside her S.U.V. on a Minneapolis\nstreet last month, a senior federal prosecutor in Minnesota sought a warrant to search the\nvehicle for evidence in what he expected would be a standard civil rights investigation into the\nagent's use of force.\nThe prosecutor, Joseph H. Thompson, wrote in an email to colleagues that the Minnesota\nBureau of Criminal Apprehension, a state agency that specializes in investigating police\nshootings, would team up with the F.B.I. to determine whether the shooting had been justified\nand lawful or had violated Ms. Good's civil rights.\nBut later that week, as F.B.I. agents equipped with a signed warrant prepared to document\nblood spatter and bullet holes in Ms. Good's S.U.V., they received orders to stop, according to\nseveral people with knowledge of the events who spoke on the condition of anonymity because\nthey were not authorized to speak publicly.\nThe orders, they said, came from senior officials, including Kash Patel, the F.B.I. director,\nseveral of whom worried that pursuing a civil rights investigation would contradict President\nTrump's claim that Ms. Good \"violently, willfully, and viciously ran over the ICE Officer\" who fired\nat her as she drove her vehicle.\nOver the next few days, top Department of Justice officials presented alternative approaches.\nFirst, they suggested prosecutors ask a judge to sign a new search warrant for the vehicle,\npredicated on a criminal investigation into whether the U.S. Immigration and Customs\nEnforcement agent who shot Ms. Good, Jonathan Ross, had been assaulted by her. Later, they\nurged the prosecutors to instead investigate Ms. Good's partner.\nSeveral of the career federal prosecutors in Minnesota, including Mr. Thompson, balked at the\nnew approach, which they viewed as legally dubious and incendiary in a state where anger over\na federal immigration crackdown was already boiling over. Mr. Thompson and five others left the\noffice in protest, setting off a broader wave of resignations that has left Minnesota's U.S.\nattorney's office severely understaffed and in crisis.\nFrom an office of about 25 criminal litigators, gone are the top prosecutors who had overseen a\nsprawling, yearslong investigation into fraud in Minnesota's social services programs, which the\nWhite House months ago cited as a reason for the immigration crackdown in the state.\nThe departures also have drained the U.S. attorney's office as it prepares complex cases,\nincluding trials in the fatal attack on a Minnesota state lawmaker and in a terrorism case, and\ninvestigations into fentanyl trafficking.\nThe prosecutors who remain have been flooded with new cases related to the immigration\ncrackdown - allegations of assaults on federal officers and lawsuits challenging the legality of\nindividual detentions of immigrants.\n\"This is potentially destroying all of the progress that we have made, working together between\nlocal and federal law enforcement officials in a very coordinated way, to actually go after the\nworst of the worst,\" Brian O'Hara, the Minneapolis police chief, said in an interview.\nNot long after Ms. Good's death, senior administration officials were quick to blame her for the\nshooting. Kristi Noem, the homeland security secretary, called Ms. Good a domestic terrorist,\nlanguage that Vice President JD Vance echoed.\nEven in a rules-shattering administration, the hasty conclusions about the shooting shocked\nfederal prosecutors in Minnesota. Veteran lawyers in the office watched numerous videos of the\nshooting. Virtually all presumed there would be a civil rights investigation into the use of force.\nAs Department of Justice officials pushed back against suggestions that a civil rights\ninvestigation was in order in the days after Ms. Good's death, clashes between Minnesota\nresidents and immigration agents escalated. The Justice Department also blocked the\nMinnesota Bureau of Criminal Apprehension from taking part in investigating Ms. Good's killing.\nAt one point, Gregory Bovino, the Border Patrol leader, called federal prosecutors, pressing\nthem to charge demonstrators with crimes. When a prosecutor asked what the operation's end\ngoal was, several people familiar with the call recalled Mr. Bovino saying that he did not intend\nto \"calm it down,\" but instead, he said, \"We're going to put it down.\"\nMr. Rosen, who took office as U.S. attorney in October, urged his top deputies again to seek the\nalternative warrant, focusing on a criminal investigation into Ms. Good's partner and her\nbehavior and ties to protest groups.\nAt that, Mr. Thompson submitted his resignation letter. Others soon followed.\nSoon after, Ms. Bondi told Fox News that the lawyers who left \"suddenly decided they didn't\nwant to support the men and women at ICE.\" Referring to them as members of the \"deep state,\"\nMs. Bondi said she had fired them.\nWeeks after Ms. Good's death, Todd Blanche, the deputy attorney general, brushed aside\nquestions about the Justice Department's refusal to open a civil rights investigation into the\nshooting, saying: \"Cases are handled differently by this department depending on the\ncircumstances.\"\nWith roughly a dozen prosecutors gone, Mr. Rosen has worked to reassure those who remain in\nthe office.\nUnease among prosecutors has continued to mount as the Justice Department announced a\ncriminal investigation into leading Democrats in the state and charges against nine people,\nincluding two journalists, accused in connection to a protest at a church in St. Paul.\nAndrew Luger, who preceded Mr. Rosen as the U.S. attorney in Minnesota during the Obama\nand Biden administrations, said the exodus of prosecutors will have far-reaching implications,\nparticularly for the stated purpose of the immigration crackdown: fighting fraud and crime.\n\"It will take years to build the contacts in state and local law enforcement that has been lost,\"\nMr. Luger said."
+  },
+  "FedWarsh_CNN_2026": {
+    "byline": "Bryan Mena",
+    "title": "Kevin Warsh confirmed as Fed chair, succeeding Jerome Powell",
+    "section": "economy",
+    "month": 5,
+    "source": "cnn",
+    "length": 3614,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3614
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 1.2,
+            "end": 60
+          },
+          {
+            "start": 0,
+            "code": 1.1,
+            "end": 60
+          },
+          {
+            "start": 61,
+            "code": 13.0,
+            "end": 574
+          },
+          {
+            "start": 574,
+            "code": 13.0,
+            "end": 957
+          },
+          {
+            "start": 957,
+            "code": 1.0,
+            "end": 1612
+          },
+          {
+            "start": 1612,
+            "code": 6.0,
+            "end": 2288
+          },
+          {
+            "start": 2288,
+            "code": 5.0,
+            "end": 3614
+          }
+        ]
+      }
+    },
+    "day": 13,
+    "page": null,
+    "text": "Washington - Kevin Warsh was narrowly confirmed Wednesday by the Senate to serve as the\n17th chair of the Federal Reserve, inheriting a central bank that has long been under political\nsiege from President Donald Trump and an economy rattled by geopolitical tensions that are\ndriving inflation higher.\nWarsh will formally succeed Fed Chair Jerome Powell, whose eight-year tenure was marked by\nseveral economic crises and a heated clash with the White House to defend the US central\nbank's political independence.\nWarsh was confirmed in a 54-45 vote, mostly split along party lines, with only Democratic Sen.\nJohn Fetterman of Pennsylvania crossing the aisle to vote in favor of Warsh's nomination. It was\nthe most partisan vote for a Fed chair nominee in history, underscoring the unease among\nDemocrats with Trump's fight against the Fed, though Republicans broadly welcome Warsh's\nleadership.\nWarsh is widely viewed as more aligned with President Donald Trump, who has long demanded\nrate cuts, but he is set to take office as inflation pressures intensify due to the US-Israeli war\nwith Iran. Inflation jumped to a three-year high in April, according to the latest Consumer Price\nIndex, and now outpaces wage growth.\nThe energy shock is complicating hopes for a swift rate cut, with investors now expecting the\nFed to keep its benchmark lending rate unchanged for the rest of the year - or even raise rates if\ninflation worsens. That prospect is likely to frustrate Trump, who may direct his ire at Warsh in\nthe same way he has done with Powell.\nThe Warsh era at the Fed is expected to usher in several changes within the institution.\nThe incoming Fed chief has proposed or hinted at reducing the size of the Fed's $6.7 trillion\nbalance sheet; coordinating more closely with the Treasury Department on the balance sheet;\ncutting back on the number of policy meetings each year from eight to as little as four; hosting\nfewer news conferences; shrinking the size of the Fed's Washington-based workforce.\nWarsh believes that such policies undermine the Fed's independence, since they essentially\namount to backstopping the government. He argues that the central bank should speed up\nrolling off its trillions in holdings.\nTrump's search for a new Fed chair lasted several months and ended in a bruising confirmation\nprocess that was stalled for some time by a key Republican - North Carolina Sen. Thom Tillis -\nwho demanded the Justice Department drop an investigation into Powell tied to testimony the\nFed chair gave to Congress last year on cost overruns for a renovation project on the Fed's\nheadquarters in Washington, DC.\nThe DOJ probe stoked fears that the Trump administration was trying to chip away at the Fed's\nindependence, which would pave the way for political interference in setting interest rates for the\nworld's largest economy.\nPowell had strongly rebuked the probe as politicized, saying in a video statement that the\ninvestigation was a consequence of broader \"threats and ongoing pressure\" by the\nadministration.\nThe probe, led by DC US Attorney Jeanine Pirro, was eventually dropped, though Pirro said she\nmay reopen it if the Fed's inspector general finds evidence of malfeasance or dereliction of duty.\nWarsh's first meeting as Fed chair is set for June 16-17, with former Fed Chair Powell retaining\na seat as governor for now. In his last news conference as chair last month, Powell\ncongratulated Warsh and said he will support him in any way he can while stepping out of\nspotlight to let the incoming Fed chief govern."
+  },
+  "FedWarsh_NYT_2026": {
+    "byline": "Colby Smith",
+    "title": "Senate Confirms Kevin Warsh as Fed Chair",
+    "section": "us/politics",
+    "month": 5,
+    "source": "new york times",
+    "length": 3735,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3735
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 13.2,
+            "end": 40
+          },
+          {
+            "start": 0,
+            "code": 13.1,
+            "end": 40
+          },
+          {
+            "start": 41,
+            "code": 13.0,
+            "end": 665
+          },
+          {
+            "start": 665,
+            "code": 5.0,
+            "end": 1702
+          },
+          {
+            "start": 1702,
+            "code": 5.0,
+            "end": 2290
+          },
+          {
+            "start": 2290,
+            "code": 6.0,
+            "end": 2881
+          },
+          {
+            "start": 2881,
+            "code": 1.0,
+            "end": 3735
+          }
+        ]
+      }
+    },
+    "day": 13,
+    "page": null,
+    "text": "The Senate on Wednesday confirmed Kevin M. Warsh to become the next chair of the Federal\nReserve, marking the start of a new era for an institution that President Trump has repeatedly\nattacked for not lowering interest rates as aggressively as he would like.\nMr. Warsh, whom Mr. Trump nominated for the top job at the central bank, was approved on a\n54 to 45 vote. He will replace Jerome H. Powell, whose term as chair ends May 15. All but one\nDemocrat in the upper chamber voted against Mr. Warsh, reflecting lingering concerns about his\nwillingness to uphold the longstanding political independence of the central bank.\nMr. Trump has taken direct aim at that autonomy since returning to the White House last year.\nHe is currently embroiled in a legal fight with Lisa D. Cook, a Fed governor he tried to fire over\nunsubstantiated allegations of mortgage fraud. The issue has since been taken up by the\nSupreme Court, which is expected to issue an opinion before its current term ends in July.\nThe president has also repeatedly insulted Mr. Powell, threatened to fire him and even backed a\nJustice Department criminal investigation into his handling of renovations of the Fed's\nheadquarters. That investigation was once a major impediment to Mr. Warsh's confirmation.\nSenator Thom Tillis, Republican of North Carolina and a member of the powerful Senate\nBanking Committee, vowed to block any Fed nominee from moving forward until the legal\nthreats against Mr. Powell were dropped.\nJeanine Pirro, the U.S. attorney for the District of Columbia, relented late last month, but she\nmaintained that the Justice Department could reopen the inquiry at any point.\nMr. Powell said last month that he would not leave the Fed after his chair term ends on May 15\nand would continue to serve as a governor, a position he can hold until January 2028. Mr.\nPowell said the pressure campaign being waged against the central bank left him no choice but\nto stay.\n\"I worry that these attacks are battering the institution and putting at risk the thing that really\nmatters to the public, which is the ability to conduct monetary policy without taking into\nconsideration political factors,\" he told reporters at his final news conference as chair late last\nmonth.\nMr. Warsh, a Wall Street veteran who served as a Fed governor from 2006 to 2011, has already\nhinted at changes to the Fed's massive portfolio of government bonds and mortgage-backed\nsecurities, what data it uses to assess the economic backdrop and how officials communicate\nabout future policy changes.\nAmong Mr. Warsh's first tasks will be to establish his credibility as an independent chair, rather\nthan someone who will do the president's bidding. During his confirmation hearing, Senate\nDemocrats sought to brand Mr. Warsh as Mr. Trump's \"sock puppet,\" a label he repeatedly\nrefuted.\nAdding to Mr. Warsh's problems is that the case for rate reductions has become much weaker\nsince the onset of the Iran war. Rising energy prices have pushed inflation sharply higher and\nfanned fears of a more persistent problem if the conflict does not end soon.\nInvestors had largely ruled out the idea of a rate cut this year as new inflation risks began to\nmount. This month, the balance tilted toward the potential for the central bank to raise interest\nrates next year.\nNo Fed official has so far called for a rate increase, but a growing group have begun to make\nthe case for the central bank to signal that one is equally plausible as a rate cut at this juncture.\nThat suggests Mr. Warsh will face a groundswell of opposition if he chooses to advocate for a\nreduction in the coming months. His first meeting as chair is scheduled for June 16-17."
+  },
+  "FedWarsh_FoxNews_2026": {
+    "byline": "Amanda Macias",
+    "title": "Senate confirms Kevin Warsh as Fed chair as Trump's economic vision comes into focus",
+    "section": "politics",
+    "month": 5,
+    "source": "fox news",
+    "length": 3256,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 17.35,
+            "end": 3256
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 13.2,
+            "end": 84
+          },
+          {
+            "start": 0,
+            "code": 13.1,
+            "end": 84
+          },
+          {
+            "start": 85,
+            "code": 13.0,
+            "end": 803
+          },
+          {
+            "start": 803,
+            "code": 1.0,
+            "end": 1383
+          },
+          {
+            "start": 1383,
+            "code": 6.0,
+            "end": 2353
+          },
+          {
+            "start": 2353,
+            "code": 5.0,
+            "end": 3256
+          }
+        ]
+      }
+    },
+    "day": 13,
+    "page": null,
+    "text": "The Senate cleared Kevin Warsh on Wednesday to lead the Federal Reserve, ushering in a\nnew era at the central bank under President Donald Trump's nominee.\nThe Senate confirmed Warsh, 54-45, concluding a monthslong search that began last summer\nfor a successor to Federal Reserve Chair Jerome Powell as his term neared its end. The vote\nwas largely along party lines, with only Pennsylvania Democrat Sen. John Fetterman crossing\nover in support.\nEarlier in the week, Warsh was confirmed to the Fed's Board of Governors, a 14-year\nappointment and a required step before serving as chair. He previously served on the board as\nits youngest member at age 35 and now returns to lead the central bank at a pivotal moment.\nThough the Federal Reserve operates largely out of public view, its decisions shape borrowing\ncosts, job growth and interest rates for millions of Americans, making Warsh's confirmation a\npivotal moment for how that influence will be wielded.\nWarsh, a lawyer and financier, steps into the role at a particularly volatile time.\nThe central bank is grappling with persistent inflation, the economic fallout from the war in Iran\nand a looming Supreme Court decision involving Fed Governor Lisa Cook, all while political\npressure builds ahead of the midterm elections in November.\nThe 56-year-old multimillionaire has already signaled a clear break from the central bank's\ncurrent approach.\nIn testimony before lawmakers on April 21, Warsh pledged to keep monetary policy \"strictly\nindependent\" and said he intended to keep the central bank \"in its lane,\" warning that the Fed\nhad become too involved in social policy.\nHe has also taken aim at what he sees as a complacent central bank, warning that large\ninstitutions are prone to inertia and that clinging to the \"status quo\" in a fast-moving economy is\nnot just outdated but dangerous.\nAt the same time, he has signaled openness to closer coordination with elected leaders and to\nwork with the White House and Congress on non-monetary matters, an approach that could\nreshape how the Fed operates in Washington.\nHow that balance is struck could define not only Warsh's tenure, but the future direction of the\ninstitution that plays a major role in the financial lives of millions of Americans.\nWarsh will take the reins from Powell, whose eight-year tenure as Fed chair concludes Friday.\nPowell, widely considered the most crisis-tested Fed chair, is not leaving the central bank\nentirely.\nPowell's term on the Fed board runs through 2028, and he has indicated he plans to remain in\nplace until all investigations into a renovation project at the Fed's headquarters are complete.\nIf Powell stepped aside entirely, it would have opened a seat for Trump to fill, giving him another\nopportunity to shape the Fed's leadership. By staying on, Powell retains influence over U.S.\nmonetary policy, potentially intensifying tensions with the president.\n\"I plan to keep a low profile as a governor. There is only ever one chair of the Federal Reserve\nBoard. When Kevin Warsh is confirmed and sworn in, he will be that chair,\" Powell told reporters\nat a news conference at the Federal Reserve on April 29."
+  },
+  "FedWarsh_NYPost_2026": {
+    "byline": "Ariel Zilber",
+    "title": "Kevin Warsh confirmed as next Fed chair - replacing Trump foe Jerome Powell - by US Senate as inflation mounts",
+    "section": "business",
+    "month": 5,
+    "source": "new york post",
+    "length": 3787,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3787
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 1.2,
+            "end": 110
+          },
+          {
+            "start": 0,
+            "code": 1.1,
+            "end": 110
+          },
+          {
+            "start": 111,
+            "code": 13.0,
+            "end": 1074
+          },
+          {
+            "start": 1074,
+            "code": 1.0,
+            "end": 1804
+          },
+          {
+            "start": 1804,
+            "code": 6.0,
+            "end": 2878
+          },
+          {
+            "start": 2878,
+            "code": 14.0,
+            "end": 3787
+          }
+        ]
+      }
+    },
+    "day": 13,
+    "page": null,
+    "text": "Kevin Warsh was confirmed as the next Federal Reserve chairman on Wednesday - even as\nsurging inflation has begun to box the central bank into one of its toughest corners in years.\nThe Senate on Wednesday voted 54-45 to elevate President Trump's pick to Fed chairman,\nwith Sen. John Fetterman (D-Pa.) the only Democrat to cast a vote in his favor. A day earlier,\nlawmakers approved Warsh to a 14-year term on the Fed's Board of Governors in a narrow 51-\n45 vote.\nWarsh is expected to replace outgoing Chair Jerome Powell by the end of the week - inheriting\nan economy where inflation is heating up again even as President Trump pushes for lower\nborrowing costs.\nPowell's term as chair expires Friday, though he is expected to remain on the Fed's board as a\ngovernor - an unusual arrangement that could create tensions inside the central bank as Warsh\nbegins reshaping monetary policy under signs that inflation is poised to accelerate because of\nthe Iran war.\n\"The Fed has a predicament,\" Derek Reisfield, co-founder and original chairman of\nMarketWatch, told The Post.\n\"While there is a lot of pressure to lower rates, typically in a rising inflation environment, the Fed\nwould be hesitant to lower rates. That might fuel inflation more.\"\nFresh inflation data released this week showed consumer prices rose 3.8% in April from a year\nearlier - the highest annual reading since mid-2023 and a sharp acceleration from March's 3.3%\npace.\nCore inflation climbed 2.8% year over year, while the Fed's preferred core PCE gauge remains\nabove 3%.\nSkanda Amarnath, executive director of Employ America and a former Fed economist, said\ninflation has \"outperformed quite considerably\" for months.\nWarsh himself has spent years warning that the Fed lost credibility after flooding the economy\nwith easy money following the pandemic.\nAt his Senate hearing last month, Warsh attacked the central bank's 2020 policy overhaul,\narguing it fueled \"the inflation surge we're still living with.\"\n\"We need central bankers who are humble, who are nimble, who are open-minded, who can\nreact,\" Warsh told lawmakers.\nBut Warsh has also recently argued that artificial intelligence could unleash a productivity boom\nthat eventually lowers inflation pressures and allows rates to fall over time.\nPowell is staying on the board in part because he says the controversy surrounding the Fed's\nover-budget headquarters renovation project still has not been fully resolved.\nThe project triggered a Justice Department probe into whether Powell misled Congress about\nsoaring renovation costs, and while prosecutors ultimately dropped the criminal investigation,\nPowell has said he wants to stay until the matter is resolved and the Fed's independence is\nprotected from political pressure.\nReisfield said one of the biggest drivers behind the recent inflation spike has been turmoil\nsurrounding the Strait of Hormuz, where disruptions have driven up oil and energy prices while\nchoking off key industrial inputs from the Persian Gulf.\n\"These are all basic supply inputs to a ton of things, like fertilizer, computer chips, etc.,\"\nReisfield said. \"So everything that relies on those inputs, which is pretty much everything in our\neconomy, is going to cost more.\"\n\"If the Iran war is over soon, those prices will drop,\" he said.\nAmarnath said Wall Street may still be underestimating the possibility that the Fed eventually\nraises rates again if inflation remains stubbornly high.\n\"The debate now is why or why not hike - not why or why not cut,\" he said.\nThat scenario would create a direct collision with Trump, who has repeatedly blasted Powell for\nrefusing to slash rates aggressively enough."
+  },
+  "HousingBill_CNN_2026": {
+    "byline": "Samantha Delouya",
+    "title": "Largest housing affordability package in a generation passes in the Senate",
+    "section": "business",
+    "month": 3,
+    "source": "cnn",
+    "length": 4322,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 4322
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 1.2,
+            "end": 74
+          },
+          {
+            "start": 0,
+            "code": 1.1,
+            "end": 74
+          },
+          {
+            "start": 75,
+            "code": 6.0,
+            "end": 827
+          },
+          {
+            "start": 827,
+            "code": 1.0,
+            "end": 1464
+          },
+          {
+            "start": 1464,
+            "code": 13.0,
+            "end": 2115
+          },
+          {
+            "start": 2115,
+            "code": 6.0,
+            "end": 3107
+          },
+          {
+            "start": 3107,
+            "code": 1.0,
+            "end": 4322
+          }
+        ]
+      }
+    },
+    "day": 12,
+    "page": null,
+    "text": "A bipartisan group of senators passed a bill Thursday aimed at improving housing affordability.\nThe measure contains roughly 40 provisions intended to increase housing supply and lower\ncosts. It remains to be seen if it can pass the House as is, and comes one month after the\nHouse of Representatives passed a similar, slimmer package.\nThe Senate's bill, called the 21st Century ROAD to Housing Act, is led by South Carolina Sen.\nTim Scott, a Republican, and Massachusetts Sen. Elizabeth Warren, a Democrat. It seeks to\nencourage local governments to expand housing development, remove regulatory barriers that\ncritics say slow construction, and expand manufactured housing, which can often be built faster\nand at lower cost than traditional homes.\nIn the years since the 2008 financial crisis, homebuilding has lagged behind demand,\ncontributing to a nationwide housing shortage that has pushed prices higher across much of the\ncountry. Lawmakers say the package aims to spur more construction by encouraging\nmunicipalities to ease zoning restrictions and by reducing federal barriers to development.\nTaken together, it's one of the most significant housing initiatives in three decades.\nIn a statement, National Housing Conference president David Dworkin applauded the bill's\npassage, calling it \"an important step forward in addressing the severe shortage of affordable\nhousing.\"\nPresident Donald Trump has pledged to address the housing affordability crisis, though the\nWhite House has so far offered few specifics about its broader strategy. Still, the administration\nhas expressed support for the bill. In a statement earlier this month, the Office of Management\nand Budget said Trump would be willing to sign the Senate's bill in its current form.\nThe House bill, called the Housing for the 21st Century Act, led by Arkansas Rep. French Hill,\ncontains a narrower set of provisions. Lawmakers in the two chambers will now need to\nreconcile differences between the bills before sending a final version to the president's desk.\nMany housing experts point to local zoning and red tape as the root of the slowdown in\nhomebuilding, something that is difficult for the federal government to address, since each local\ngovernment makes its own rules.\nBut if land-use regulations were relaxed, an extra 2.5 million housing units could be added to\nthe US in the next decade, a Goldman Sachs report found.\nThe bills include provisions to encourage states and local governments to adopt more pro-\nhousing land use and zoning policies.\nThe bill would also make it easier to expand the supply of manufactured homes, which are built\nin factories and typically faster and cheaper to produce than traditional, site-built houses.\nThe requirement to add wheels adds costs and can limit where these homes are allowed, often\nconfining them to mobile home parks under local zoning rules. The bill eliminates that rule -\nwhich could cut the cost of each manufactured home by $5,000 to $10,000, according to the\nBipartisan Policy Center.\nIn January, Trump signed an executive order banning large institutional investors from buying\nsingle family homes. Unlike the House's bill, the Senate's version contains provisions that follow\nthrough on Trump's order.\nWhile the bill bans large investors, including Wall Street firms, from buying new homes, it still\nallows those investors to build new construction and rehabilitate existing homes.\nLarge investors, like private equity firm Blackstone, have been blamed for the US' housing woes\nby both sides of the political aisle in recent years.\nHowever, the data does not necessarily support the idea that large investors are a major culprit\nbehind the country's affordability crisis.\nInvestors who own more than 100 properties make up less than 1% of the market nationwide,\naccording to an August report from the American Enterprise Institute's housing center.\nJay Parsons, a rental housing economist, argued that banning institutional investor ownership of\nsingle-family homes could end up pushing renters out of certain neighborhoods and may make\nrent more expensive for everyone.\n\"There is certainly a lack of available starter homes for sale, but this isn't going to solve that root\nissue,\" he added."
+  },
+  "HousingBill_NYT_2026": {
+    "byline": "Ronda Kaysen",
+    "title": "House Passes Housing Bill, Uniting on a Measure to Bring Down Costs",
+    "section": "us/politics",
+    "month": 5,
+    "source": "new york times",
+    "length": 4900,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 4900
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 13.2,
+            "end": 67
+          },
+          {
+            "start": 0,
+            "code": 13.1,
+            "end": 67
+          },
+          {
+            "start": 68,
+            "code": 13.0,
+            "end": 700
+          },
+          {
+            "start": 700,
+            "code": 13.0,
+            "end": 2471
+          },
+          {
+            "start": 2471,
+            "code": 1.0,
+            "end": 3220
+          },
+          {
+            "start": 3220,
+            "code": 13.0,
+            "end": 3922
+          },
+          {
+            "start": 3922,
+            "code": 6.0,
+            "end": 4900
+          }
+        ]
+      }
+    },
+    "day": 20,
+    "page": null,
+    "text": "The House passed a sprawling housing bill on Wednesday aimed at tackling a major cost-of-\nliving issue, bringing Congress a step closer to passing the most substantial housing legislation\nin a generation.\nThe package, the first major legislation in 36 years aimed at creating and bolstering housing\nprograms, passed on a lopsided bipartisan vote, reflecting a rare area of election-year\nconsensus in the otherwise deeply divided Congress. But its fate remained uncertain amid\nlingering disagreements among lawmakers over its details and as President Trump, who has\nnot made housing a priority, has expressed only lukewarm support.\nThe legislation had been stalled for months as Republicans feuded among themselves about\nkey provisions. Proponents reached a breakthrough this week when White House officials\nstruck a closed-door agreement with House leaders over the president's top priority in the\ndebate: limiting the role that institutional investors play in the housing market.\nA White House official who insisted on anonymity to discuss the private negotiations confirmed\nthat those changes led Mr. Trump to support the measure. On Wednesday, the White House\nreleased a statement saying that the administration \"strongly supports\" passage of the bill and\nurged the Senate to take it up and pass it.\nRepublican leaders fast-tracked the measure through the House on Wednesday using a\nprocess that barred any changes, limited debate and required a two-thirds majority. The vote\nwas 396 to 13, sending it back to the Senate, which passed a different version of the measure in\nMarch and still must approve the revisions made by the House.\nWhether or how quickly that will happen remains unclear.\nGone from the House bill are several Senate priorities, including one that would permanently\nauthorize grant funding for housing-related disaster assistance in communities; another that\nwould reward communities that build more housing with grants.\nOn Wednesday morning, Senators Tim Scott, Republican of South Carolina, and Elizabeth\nWarren, Democrat of Massachusetts, who lead the Banking Committee, released a joint\nstatement throwing cold water on a final agreement.\nThe bill's fate may ultimately come down to the whims of Mr. Trump, who has been singularly\nfocused on assuring that it puts restrictions on institutional investors, a priority he laid out in an\nexecutive order earlier this year.\nThe package, should it pass, would give both Republicans and Democrats, who are in a bitter\nmidterm battle for control of Congress, a substantial victory to bring home to voters eager for\nfinancial relief at a time when polls have found the public has an increasingly dark view of the\neconomy.\nHigh housing costs are among Americans' biggest concerns as they head to the ballot box in\nNovember. Home prices are up 50 percent since the start of the pandemic and rents remain\nhigh, too. Almost half of rental households - a record high - are cost burdened, meaning they\nspend a third of their income on housing costs. With inflation rising amid a war with Iran, the 30-\nyear mortgage rate is around 6.5 percent, keeping the cost of home buying high.\nThat provided a strong political incentive for Republicans to deliver housing relief, and prodded\nDemocrats, who have made their vow to tackle cost-of-living issues the cornerstone of their\nmidterm campaign pitch, to go along.\n\"It's inconceivable that members of the House and Senate would want to go home and face\nconstituents who are legitimately frustrated with housing affordability and not be able to tell\nthem, 'I got this bill passed,'\" said David M. Dworkin, president of the National Housing\nConference.\nAfter a two-month standoff, Mr. Hill and Representative Maxine Waters of California, the senior\nDemocrat on the Financial Services Committee, reached their own deal on proposed changes.\nOne of the biggest changes was a substantial rewrite of the institutional investors provision.\nThe House agreement initially stripped out the Senate's restriction on single family homes that\nwere built exclusively as rentals, which required developers to sell the properties after seven\nyears. That restriction met fierce resistance from home builders, housing groups and some\nlegislators who argued it could make it more difficult to build when the country is in dire need of\nnew housing.\nThe revisions alienated both conservative Republicans and liberal Democrats. On Monday,\nSenator Bernie Moreno, Republican of Ohio, lashed out at the House bill.\nAfter several days of closed-door talks including Speaker Mike Johnson and White House\nofficials, the House backed down, restoring much of the Senate's original institutional investor\nprovision. But the time limit on how long investors can own homes built as rentals was removed,\nsatisfying housing groups and home builders."
+  },
+  "HousingBill_NYPost_2026": {
+    "byline": "Mary K. Jacob",
+    "title": "Congress advances housing bill without Trump's proposal to ban investors from buying up single-family homes",
+    "section": "real-estate",
+    "month": 2,
+    "source": "new york post",
+    "length": 4019,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 4019
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 6.2,
+            "end": 107
+          },
+          {
+            "start": 0,
+            "code": 6.1,
+            "end": 107
+          },
+          {
+            "start": 108,
+            "code": 13.0,
+            "end": 480
+          },
+          {
+            "start": 480,
+            "code": 1.0,
+            "end": 1122
+          },
+          {
+            "start": 1122,
+            "code": 13.0,
+            "end": 2586
+          },
+          {
+            "start": 2586,
+            "code": 6.0,
+            "end": 3351
+          },
+          {
+            "start": 3351,
+            "code": 1.0,
+            "end": 4019
+          }
+        ]
+      }
+    },
+    "day": 11,
+    "page": null,
+    "text": "President Donald Trump's bid to block large institutional investors from buying single-family\nhomes was left out of a sweeping bipartisan housing package that sailed through the House\nMonday in a 390-9 vote.\nThe \"Housing for the 21st Century Act\" passed without including the White House-backed\nrestriction, despite a late push from the Office of Management and Budget.\nAt its core, the fight over whether to bar large institutional investors from buying single-family\nhomes goes to the heart of one questions millions of Americans are asking: why is it so hard to\nafford a house?\nWith home values up more than 50% since 2019 and sales slumping to a 30-year low, first-time\nbuyers are increasingly competing not just with one another, but the deep-pocketed firms able\nto pay in cash. Supporters of restrictions argue that giving families priority could ease pressure\non prices and restore access to homeownership, while opponents warn that limiting investors\nrisks disrupting capital flows and housing supply.\nIn a formal statement to The Post, Davis R. Ingle of the Executive Office of the President said\nthe administration is \"pleased that Congress has begun working on legislation that would help\nmake housing affordable for Americans.\"\nBut the administration made clear it views the legislation as incomplete.\nWhile acknowledging that some Trump priorities were included, Ingle said the bill \"still lacks\nother presidential priorities, particularly a ban on the purchase of single-family homes by large\ninstitutional investors. This is a key priority that will do much to drive down the cost of single-\nfamily homes.\"\nAs first reported by the Wall Street Journal, Trump officials had urged Republicans to attach the\ninvestor ban to housing legislation moving through Congress. Lawmakers, however, advanced\nthe broader supply-focused package without adding the amendment.\nFrench Hill, chairman of the House Financial Services Committee, pushed back on suggestions\nthat he had outright rejected the proposal.\nIn a statement provided by his office, Hill's deputy communications director said, \"Monday's\n390-9 vote on the Housing for the 21st Century Act is a testament to all the work that House\nFinancial Services Committee members have put in over the last 13 months.\"\nAccording to separate sources, no formal proposal text was received from the White House\nbefore the vote, and the bill moved under suspension - a process that typically does not allow\namendments.\nMarlin Stutzman, a Republican from Indiana, is drafting separate legislation and said leaving the\nprovision out of Monday's bill was \"nothing intentional towards the White House.\"\n\"There's a lot of support for the proposal that President Trump put forward,\" Stutzman said.\nStutzman framed the push as part of a broader effort to ease financial strain on households.\n\"The American people have been through so much over the last five years because of COVID\nand the Biden administration. They need a break. They need a reprieve,\" he said.\n\"One of the things that I've tossed out there is for a 100-day waiting period - so that if the house\nis on the market longer than 100 days, then institutional investors could come in and be a part of\nthe purchase,\" he said.\nInstitutional landlords such as Blackstone, which says its single-family holdings represent a\nsmall fraction of its overall assets and that it has been a net seller over the past decade, have\ndefended their role in the market.\nIn a statement to The Post, a Blackstone spokesperson said, \"Our ownership of US single-\nfamily homes represents about 2% of our real estate assets under management and 0.5% of\nthe overall firm.\"\nInstitutional investors account for a relatively small slice of the nation's housing stock, but their\npresence in certain fast-growing markets has fueled political backlash, especially among\nyounger voters, as home prices continue to skyrocket."
+  },
+  "HousingBill_FoxNews_2026": {
+    "byline": "Adam Pack",
+    "title": "Trump-backed housing bill clears House after GOP defies Senate pressure campaign",
+    "section": "politics",
+    "month": 5,
+    "source": "fox news",
+    "length": 3548,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 17.35,
+            "end": 3548
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 13.2,
+            "end": 80
+          },
+          {
+            "start": 0,
+            "code": 13.1,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "code": 13.0,
+            "end": 467
+          },
+          {
+            "start": 467,
+            "code": 13.0,
+            "end": 972
+          },
+          {
+            "start": 972,
+            "code": 6.0,
+            "end": 1750
+          },
+          {
+            "start": 1750,
+            "code": 12.0,
+            "end": 2326
+          },
+          {
+            "start": 2326,
+            "code": 13.0,
+            "end": 3548
+          }
+        ]
+      }
+    },
+    "day": 20,
+    "page": null,
+    "text": "The House passed a sweeping housing bill backed by President Donald Trump on Wednesday,\nhanding Republicans a potential affordability win ahead of November's midterms.\nLawmakers voted overwhelmingly 396-13 to send the bipartisan measure aimed at boosting\nhousing supply and homeownership to the Senate, where it will need final sign-off before being\nsigned into law by the president.\n\"The White House supports the House's housing bill thanks to the changes that were made,\" a\nWhite House official told Fox News Digital.\nThe president's support is a major victory for House GOP leadership, who defied a pressure\ncampaign from the Senate to pass the upper chamber's rival housing bill without any changes.\nThe amended House bill's future remains uncertain in the Senate, where it will need to\novercome a 60-vote threshold and potential frustration over the lower chamber's modifications.\nThe final House bill struck out a controversial provision in the Senate-passed measure that\nrequired single-family homes owned by large investors for the purpose of renting to be sold off\nwithin seven years.\nCritics argued the measure could reduce housing supply and would hurt the build-to-rent\nindustry, which provides rental options for Americans priced out of homeownership.\nThe package preserved a ban on large institutional investors from buying new single-family\nhomes. That provision is a top priority of the Trump administration, as well as leading\nprogressives, such as Sen. Elizabeth Warren, D-Mass., who argues it would help individual\nhomebuyers compete with well-funded investors.\nLarge institutional investors own just a sliver of the nation's housing stock.\nSeven in 10 voters said they would support a ban on large investors owning more than 350\nhomes from purchasing more, according to a May survey commissioned by the Bipartisan\nPolicy Center. Support dipped among some supporters when respondents were told the\nprovision could reduce the supply of rental homes.\n\"This bill prioritizes American families by expanding homeownership, enhancing affordability,\nreducing burdensome regulations that drive up costs, and increasing housing supply\nnationwide,\" House Financial Services Chairman French Hill, R-Ark., said in a statement.\nStill, the bill faced resistance from some conservatives over an unrelated provision regulating\ncentral bank digital currencies (CBDC).\nThirteen conservative lawmakers voted against the bipartisan housing measure over concerns\nabout language temporarily banning CBDCs, which they argue would open the door to\nunchecked financial surveillance.\nGOP privacy hawks have long pushed for a permanent ban and have argued that a short-term\nprohibition would permit the Federal Reserve to issue a digital token after it expires in 2030.\n\"A temporary ban is the worst of both worlds: political cover today, a clear runway tomorrow,\"\nRep. Warren Davidson, R-Ohio, wrote in an op-ed this week. \"Make it permanent, or take it out.\"\nGOP leadership has pointed to the housing bill as part of Republicans' broader push to address\ncost-of-living issues ahead of the midterm elections.\n\"Increased housing costs and lack of quality supply are two issues that impact nearly every\nAmerican family,\" House Speaker Mike Johnson, R-La., said at a news conference on\nWednesday.\n\"This is something that every American in this country is going to be happy to see, to have lower\nhousing costs,\" House Majority Leader Steve Scalise, R-La., said."
+  },
+  "CAChemical_FoxNews_2026": {
+    "byline": "Kelly McGreal",
+    "title": "Disneyland remains open as evacuation zone shrinks around chemical tank scare",
+    "section": "travel",
+    "month": 5,
+    "source": "fox news",
+    "length": 2726,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 2726
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 10.2,
+            "end": 77
+          },
+          {
+            "start": 0,
+            "code": 10.1,
+            "end": 77
+          },
+          {
+            "start": 78,
+            "code": 10.0,
+            "end": 309
+          },
+          {
+            "start": 309,
+            "code": 9.0,
+            "end": 735
+          },
+          {
+            "start": 735,
+            "code": 10.0,
+            "end": 1479
+          },
+          {
+            "start": 1479,
+            "code": 12.0,
+            "end": 2212
+          },
+          {
+            "start": 2212,
+            "code": 9.0,
+            "end": 2726
+          }
+        ]
+      }
+    },
+    "day": 26,
+    "page": null,
+    "text": "Disneyland Resort remains open as emergency crews continue responding to a chemical\nincident at a nearby aerospace facility in Orange County, California, though officials said the\nimmediate threat of a major explosion has passed.\nThe incident began May 21 at a GKN Aerospace facility in Garden Grove after a storage tank\ncontaining methyl methacrylate, a flammable industrial chemical, overheated, according to the\nOrange County Register.\nAuthorities initially ordered evacuations affecting tens of thousands of residents across parts of\nGarden Grove, Anaheim and surrounding communities amid concerns the tank could leak\nhazardous chemicals or explode.\n\"Disneyland Resort is approximately five miles from the incident and at this time, is not inside\nthe evacuation zone,\" Disneyland said in a statement shared with Fox News Digital.\n\"The resort remains open to guests. We are actively monitoring the situation and taking\nguidance from local authorities.\"\nOrange County fire officials said Monday that crews had stabilized the tank and eliminated the\nthreat of a BLEVE, or boiling liquid expanding vapor explosion, after pressure inside the\ncontainer was safely released, according to the Register.\nThe resort also advised guests to check local guidance before traveling.\nIt warned that nearby road closures, detours or traffic disruptions could affect how visitors get to\nand from the parks.\nThe situation sparked discussion among Disneyland fans online, with some saying they\nchanged their plans because of the chemical incident, while others reported lighter-than-usual\ncrowds over the holiday weekend.\n\"We canceled our week-long Disneyland trip because of the Garden Grove chemical spill,\" one\nReddit user wrote.\nAnother commenter said the park appeared quieter than expected, writing, \"Between the\nchemicals and the end of the California resident pass, things are gonna be slow.\"\nOthers said the parks were still operating normally despite concerns nearby.\n\"I'm here. It's definitely not slow!\" one user wrote.\nDisneyland said it will continue to provide updates if the incident begins affecting resort\noperations.\nFox News Digital previously reported that officials initially feared the overheated chemical tank\ncould either spill thousands of gallons of hazardous material or explode.\nEmergency crews warned at the time that the 34,000-gallon tank containing methyl\nmethacrylate was \"unable to be secured and mitigated,\" prompting expanded evacuation orders\nacross parts of Orange County.\nOfficials later said the threat level decreased after crews successfully stabilized the tank and\nrelieved pressure inside the container."
+  },
+  "CAChemical_NYT_2026": {
+    "byline": "Pooja Salhotra, Soumya Karlamangla, Rebecca Fairley Raney, Hiroko Tabuchi",
+    "title": "Toxic Explosion Feared at California Chemical Plant",
+    "section": "us",
+    "month": 5,
+    "source": "new york times",
+    "length": 3542,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3542
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 9.2,
+            "end": 51
+          },
+          {
+            "start": 0,
+            "code": 9.1,
+            "end": 51
+          },
+          {
+            "start": 52,
+            "code": 9.0,
+            "end": 1226
+          },
+          {
+            "start": 1226,
+            "code": 9.0,
+            "end": 1992
+          },
+          {
+            "start": 1992,
+            "code": 6.0,
+            "end": 2241
+          },
+          {
+            "start": 2241,
+            "code": 9.0,
+            "end": 2917
+          },
+          {
+            "start": 2917,
+            "code": 10.0,
+            "end": 3542
+          }
+        ]
+      }
+    },
+    "day": 22,
+    "page": null,
+    "text": "Raney, Hiroko Tabuchi\nHazmat experts worked desperately on Friday to stop a tank filled with an extremely toxic\nchemical from exploding and potentially igniting a large fireball at a plant in Orange County,\nCalif.\nTens of thousands of residents were told to leave their homes - some for the second\nconsecutive day - as health officials warned that they were unsure of the extent of the potential\ndanger. \"You could have a combustion event that could be pretty catastrophic,\" said Joseph E.\nShepherd, a professor at the California Institute of Technology.\nThe crisis started Thursday at the GKN Aerospace plant in Garden Grove, about 35 miles south\nof Los Angeles. A leak in a tank containing a highly toxic chemical used in plastic manufacturing\nappeared to have been averted.\nBut on Friday, employees saw that the tank was bulging, a sign it was still \"actively in crisis,\" as\none official described it. The manufacturer said a valve had been damaged, preventing a\ncontrolled release.\n\"We were handed this situation where only two things could happen,\" said the official, Craig\nCovey, an incident commander with the Orange County Fire Authority. \"It can crack and leak, or\nit can blow up.\"\nThe tank contains methyl methacrylate, an industrial chemical used in plastics and\nmanufacturing. It is extremely flammable, experts said, and when inhaled can cause severe\nrespiratory distress, skin irritation and hospitalization.\nResidents who had been evacuated on Thursday and allowed to return to their homes were told\nagain that they needed to leave on Friday, with the danger zone covering an even wider part of\nthe county. More than a dozen schools were closed, and multiple evacuation centers had been\nestablished.\nGKN Aerospace makes components used in commercial and military aircraft. The California\nsite, one of the company's 32 global manufacturing plants, produces clear components such as\ncabin windows for airliners or canopies for fighter jets.\nThe Trump administration has proposed rolling back Biden-era chemical disaster rules aimed at\npreventing accidents at thousands of industrial facilities, and has proposed eliminating an\nindependent federal agency that investigates chemical spills.\nMethyl methacrylate, the highly flammable organic compound at the center of the chemical\ncrisis in Garden Grove, Calif., is widely used to manufacture resins and acrylic plastics, such as\nPlexiglas.\nThe Environmental Protection Agency warns that even short-term exposure can cause skin and\neye irritation, alongside respiratory issues - including chest tightness, shortness of breath,\ncoughing and wheezing.\nJoseph Allen, a professor of environmental health at Harvard University, said the scale of the\ncurrent crisis reminded him of the 2023 train derailment in East Palestine, Ohio, where similar\ntoxic chemicals were released, causing widespread public health concerns.\nChristian Mazariegos was watching the news at work Friday when he saw an evacuation zone\nposted for areas of Orange County, Calif. He realized his house was right in the middle of it.\nHe was among the 40,000 people around Garden Grove, Calif., subject to orders to flee after a\nchemical crisis began unfolding at a nearby industrial plant.\n\"We don't know how many days we will be out,\" he said.\nGov. Gavin Newsom of California has been briefed on the chemical leak in Garden Grove, his\noffice said on social media. His administration has been coordinating with local agencies and\nmonitoring the situation since last night."
+  },
+  "CAChemical_NYPost_2026": {
+    "byline": "Ross O'Keefe",
+    "title": "Gov. Gavin Newsom declares state of emergency over fears of toxic tank explosion",
+    "section": "us-news",
+    "month": 5,
+    "source": "new york post",
+    "length": 3606,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 18.3,
+            "end": 3606
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 6.2,
+            "end": 80
+          },
+          {
+            "start": 0,
+            "code": 6.1,
+            "end": 80
+          },
+          {
+            "start": 81,
+            "code": 6.0,
+            "end": 460
+          },
+          {
+            "start": 460,
+            "code": 2.0,
+            "end": 1472
+          },
+          {
+            "start": 1472,
+            "code": 9.0,
+            "end": 2722
+          },
+          {
+            "start": 2722,
+            "code": 9.0,
+            "end": 3606
+          }
+        ]
+      }
+    },
+    "day": 23,
+    "page": null,
+    "text": "Gov. Gavin Newsom declared a state of emergency in Orange County on Saturday after a\nhazardous chemical incident at an aerospace facility forced the evacuation of tens of thousands\nof residents.\nThe emergency proclamation allows California to ramp up its response as crews continue\nscrambling to contain the dangerous situation and assist displaced families across the region.\n\"The safety of Orange County residents is the top priority,\" Newsom wrote in a statement. \"We\nare mobilizing every state resource available to support local responders and make sure the\ncommunity has what they need to stay safe.\"\nUnder the order, the California Governor's Office of Emergency Services and other state\nagencies have been directed to support Orange County and local jurisdictions dealing with the\nfallout from the incident.\nThe declaration also unlocks additional emergency powers and resources, including the\npossible use of state-owned properties and fairgrounds as temporary shelters for evacuated\nresidents if needed.\nCalifornia Governor's Office of Emergency Services Director Caroline Thomas Jacobs said the\nstate is \"committed to a unified, whole-of-government response focused on keeping our\ncommunities safe.\"\nOfficials have not yet said when residents may be allowed to return home as emergency crews\ncontinue monitoring the hazardous conditions surrounding the aerospace facility.\nOrange County Fire Authority Division Chief Craig Covey gave an update Saturday morning,\nsaying the tank had increased from 77 degrees to 90 degrees in temperature after they\nincorrectly measured the outside of the tank with a drone instead of the actual liquid\ntemperature.\nHe said the liquid is increasing by a degree an hour on average. Fire officials expect the tank to\neither rupture or potentially explode. If the tank explodes, it could damage nearby properties and\npotentially ignite a fire.\nOrange County Rep. Derek Tran said in a Saturday press conference that he's concerned about\nthe other tanks if the one does explode.\n\"The additional part to all of this that complicates things are the two other tanks that are located\nin there. While those tanks are not failing, they contain 30-something thousand additional\ngallons of the same toxic chemicals. So, we are watching everything,\" he said.\nAbout 40,000 residents have evacuated so far, and about 15% of those contacted by officials\nhave decided to stay home. State and local officials have urged everyone in the area to\nevacuate.\n\"There is a lot of anxiety over this,\" he said. \"We are not giving up and accepting the fact that\nthis thing failed. We will try to find a solution.\"\nThe chemical that could be released, methyl methacrylate, is used in products found in nail\nsalons, barber shops, and other similar settings.\nCovey said it is a \"highly toxic substance\" that can \"impact the respiratory system, cause skin\nirritation and eye irritation.\"\nDr. Regina Chinsio-Kwong said at a news conference Friday that it can cause \"significant\nirritation in the lungs, the nasal passages,\" along with nausea and dizziness. Heavy doses of\nthe substance could \"cause severe respiratory distress and hospitalization.\"\nDisneyland Resort and Knott's Berry Farm said they are monitoring the situation, according to\nthe Orange County Register. Both parks said they have not faced an impact.\nFire officials are still working through solutions, including cooling the tank with water to avoid\npressure from building up, but are also preparing in case it ruptures or explodes."
+  },
+  "CAChemical_CNN_2026": {
+    "byline": "Taylor Romine, Rebekah Riess, Sarah Dewberry, Alaa Elassar",
+    "title": "Officials race to cool down tank containing toxic chemical as 50,000 residents remain under evacuation order in California",
+    "section": "us",
+    "month": 5,
+    "source": "cnn",
+    "length": 3911,
+    "year": 2026,
+    "irrelevant": false,
+    "annotations": {
+      "tone": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 19.35,
+            "end": 3911
+          }
+        ]
+      },
+      "irrelevant": {
+        "annotator_mia_jacobson": false
+      },
+      "framing": {
+        "annotator_mia_jacobson": [
+          {
+            "start": 0,
+            "code": 9.2,
+            "end": 122
+          },
+          {
+            "start": 0,
+            "code": 9.1,
+            "end": 122
+          },
+          {
+            "start": 123,
+            "code": 2.0,
+            "end": 827
+          },
+          {
+            "start": 827,
+            "code": 9.0,
+            "end": 1221
+          },
+          {
+            "start": 1221,
+            "code": 9.0,
+            "end": 1979
+          },
+          {
+            "start": 1979,
+            "code": 10.0,
+            "end": 2475
+          },
+          {
+            "start": 2475,
+            "code": 7.0,
+            "end": 2875
+          },
+          {
+            "start": 2875,
+            "code": 13.0,
+            "end": 3395
+          },
+          {
+            "start": 3395,
+            "code": 9.0,
+            "end": 3911
+          }
+        ]
+      }
+    },
+    "day": 24,
+    "page": null,
+    "text": "Emergency crews in Orange County, California, are working nonstop to prevent an overheating\ntank filled with a toxic chemical from leaking or triggering what could be a catastrophic explosion\nas approximately 50,000 residents remain under an evacuation order.\nCalifornia Gov. Gavin Newsom declared a state of emergency in Orange County on Saturday as\nthe state ramps up its response to the hazardous chemical incident, including expanding shelter\navailability.\nAuthorities have spent the past days trying to prevent the tank, which is full of the chemical\nmethyl methacrylate, from exploding after it began to overheat. The evacuation zone includes a\n9-square-mile area around the aerospace facility.\nOrange County Fire Authority Captain Steve Concialdi told CNN \"the air quality is good\" and\nreadings were showing safe conditions.\nThe chemical, also known as MMA, is used to manufacture plastics and can potentially cause\nrespiratory issues, according to the Environmental Protection Agency.\nSome residents have reported symptoms including throat and nasal irritation, as well as\ndizziness.\nOfficials had been using drones to measure the temperature of the tank and had initially\nbelieved the tank was cooling off. But Orange County Fire Authority Division Chief and Unified\nIncident Commander Craig Covey said on Saturday the temperature has risen to 90 degrees.\nConcialdi told CNN on Saturday crews are racing to stabilize the compromised tank by cooling\nand neutralizing the chemical in hopes it will solidify from the outside inward.\n\"A couple things could happen. The tank could crack and start spilling out all that 7,000 gallons\nof chemical, or there could be a catastrophic explosion and the other two tanks would be\naffected as well,\" the fire captain said.\n\"Letting this thing just fail and blow up is unacceptable to us,\" Covey said.\nThe industrial site where the tank is located is about 5 miles from Disneyland and about 4 miles\nfrom Knott's Berry Farm. Both parks told CNN they are actively monitoring the situation and are\nfocused on guests' and employees' well-being and safety. The parks, which are both outside the\nevacuation zone, remain open and operational.\nThe site where the chemical tank is overheating belongs to GKN Aerospace Transparency, a\nBritish company that makes landing gear and other parts for airplanes.\nIssues revealed in a November 2020 inspection at the Garden Grove facility led to a violation\nnotice and GKN Aerospace paying nearly $1 million in a settlement.\nThe inspection by the South Coast Air Quality Management District determined the site had\nfailed to maintain and keep required records documenting its VOC emissions, which produce\npoor air quality if they are released at harmful levels.\nDemocratic Congressman Derek Tran, whose district includes Garden Grove, said on Friday he\nhad spoken to GKN Aerospace leadership and urged the company \"to take full responsibility for\nthe panic and disruption that tens of thousands of residents are currently experiencing.\"\nAuthorities warned there were many factors that could contribute to the tank's demise, which is\nwhy they expanded the evacuation orders to such a large area.\n\"This is highly volatile, it's highly toxic and it's highly flammable,\" Covey said.\nThe air outside of the evacuation zone should be safe, Dr. Regina Chinsio-Kwong, the Orange\nCounty Health Officer, said in a Saturday update.\nExposure to MMA can cause \"significant irritation\" to the lungs and nasal passages, as well as\ndizziness and nausea, Chinsio-Kwong said. There are not many documented cases of human\ninteraction, so it is unpredictable what the effects of a potential explosion could be on the\npopulation.\n\"We're going into unique times and we have limited information,\" Chinsio-Kwong said."
+  }
+}
